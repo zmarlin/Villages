@@ -1,53 +1,83 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:30:00Z",
+  "generatedAt": "2026-12-19T13:06:01.821Z",
   "weather": {
-    "high": 61,
-    "low": 41,
-    "rainChance": 10,
-    "windMph": 11,
-    "condition": "Partly cloudy and crisp"
+    "high": 60,
+    "low": 44,
+    "rainChance": 0,
+    "windMph": 14,
+    "condition": "Overcast"
   },
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "Evening square performance"
+      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
+      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "Market Square waterfront stage"
+      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
+      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "Paddock Square stage"
+      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
+      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "The Market at Sawgrass Grove"
+      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
+      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
     }
   ],
   "squareEvents": [
     {
-      "title": "Weekend Farmers & Artisan Market",
-      "location": "Brownwood Paddock Square",
+      "title": "Town Square Markets & Daytime Activities",
+      "location": "Town Squares",
       "time": "9:00 AM - 2:00 PM",
-      "details": "Local produce, crafts, and live acoustic sets"
+      "details": "Check official square calendar for today's market hours"
     }
   ],
   "news": [
     {
-      "title": "Sample Headline \u2014 Replaced Automatically by n8n at 5:30 AM",
-      "link": "https://www.villages-news.com/",
-      "pubDate": "2026-12-19",
-      "snippet": "Once your n8n workflow runs, live local headlines from Villages-News appear here automatically."
+      "title": "Golf courses to remain closed indefinitely in wake of heavy rain",
+      "link": "https://www.villages-news.com/2026/12/19/golf-courses-to-remain-closed-indefinitely-in-wake-of-heavy-rain/",
+      "pubDate": "Sat, 19 Dec 2026 13:00:54 +0000",
+      "snippet": "Golf courses will be closed indefinitely in the wake of the deluge of rain that soaked The Villages this past week.\nRead more: Golf courses to remain closed ind"
+    },
+    {
+      "title": "Live Square Entertainment for Saturday, December 19",
+      "link": "https://www.villages-news.com/2026/12/18/live-square-entertainment-for-saturday-december-19-2/",
+      "pubDate": "Sat, 19 Dec 2026 02:00:24 +0000",
+      "snippet": "Nightly entertainment performing in The Villages Town Squares on December 19, 2026\nRead more: Live Square Entertainment for Saturday, December 19"
+    },
+    {
+      "title": "Investigators visit Glenbrook home after Villager and teen lover charged in husband’s murder",
+      "link": "https://www.villages-news.com/2026/12/18/investigators-visit-glenbrook-home-after-villager-and-teen-lover-charged-in-husbands-murder/",
+      "pubDate": "Fri, 18 Dec 2026 23:59:46 +0000",
+      "snippet": "Investigators were at a home in The Villages on Friday as they work to unravel the sordid death of a 67-year-old man allegedly killed by his wife and her teenag"
+    },
+    {
+      "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash",
+      "link": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
+      "pubDate": "Fri, 18 Dec 2026 23:30:54 +0000",
+      "snippet": "An 83-year-old woman was critically injured in a Friday morning crash on U.S. Hwy. 441 in Lady Lake.\nRead more: 83-year-old woman extricated from Lexus after su"
+    },
+    {
+      "title": "Wife arrested after another boozy brawl at home in The Villages",
+      "link": "https://www.villages-news.com/2026/12/18/wife-arrested-after-another-boozy-brawl-at-home-in-the-villages/",
+      "pubDate": "Fri, 18 Dec 2026 23:00:59 +0000",
+      "snippet": "A 74-year-old woman in the Village of Duval was arrested early Friday after allegedly punching her husband in the face during a drunken argument.\nRead more: Wif"
+    },
+    {
+      "title": "Driver who hit landscaper in 2025 in The Villages back in trouble",
+      "link": "https://www.villages-news.com/2026/12/18/driver-who-hit-landscaper-in-2025-in-the-villages-back-in-trouble/",
+      "pubDate": "Fri, 18 Dec 2026 22:30:15 +0000",
+      "snippet": "A man who got off with probation after a hit-and-run crash in 2025 that injured a landscaper in The Villages is back in trouble.\nRead more: Driver who hit lands"
     }
   ],
   "communityNotes": {
     "golfAndRec": "Check DistrictGov.org for daily golf course maintenance & pool updates.",
-    "trafficAndGates": "Normal traffic flow along Morse Blvd and CR 466."
+    "trafficAndGates": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
   }
 }
