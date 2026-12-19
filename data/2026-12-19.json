@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T19:18:12.439Z",
+  "generatedAt": "2026-12-19T19:26:46.620Z",
   "weather": {
     "high": 61,
     "low": 44,
@@ -37,10 +37,16 @@
   ],
   "squareEvents": [
     {
-      "title": "Town Square Markets & Daytime Activities",
+      "title": "Shop & Dine Saturdays",
       "location": "Town Squares",
+      "time": "All Day",
+      "details": "Shop local and enjoy dining specials across The Villages Town Squares."
+    },
+    {
+      "title": "Hometown Market",
+      "location": "Brownwood Paddock Square / Town Squares",
       "time": "9:00 AM - 2:00 PM",
-      "details": "Check official square calendar for today's market hours"
+      "details": "Browse local vendors, fresh produce, and artisan goods (check seasonal schedule)."
     }
   ],
   "news": [
