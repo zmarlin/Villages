@@ -1,53 +1,94 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:30:00Z",
+  "generatedAt": "2026-12-19T19:26:46.620Z",
   "weather": {
     "high": 61,
-    "low": 41,
-    "rainChance": 10,
-    "windMph": 11,
-    "condition": "Partly cloudy and crisp"
+    "low": 44,
+    "rainChance": 0,
+    "windMph": 14,
+    "condition": "Overcast"
   },
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "Evening square performance"
+      "act": "Rocky and The Rollers",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "Market Square waterfront stage"
+      "act": "Sheila &#038; The Sound",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "Paddock Square stage"
+      "act": "40 Years 2 Late",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Live Music (5:00 PM - 9:00 PM)",
-      "notes": "The Market at Sawgrass Grove"
+      "act": "Greg Warren Trio 12pm-3pm | DeadLanders 5pm-9pm",
+      "notes": "12:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "CLUB CTRL Feat. DJ Lu-S",
+      "notes": "5:00 PM - 9:00 PM"
     }
   ],
   "squareEvents": [
     {
-      "title": "Weekend Farmers & Artisan Market",
-      "location": "Brownwood Paddock Square",
+      "title": "Shop & Dine Saturdays",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Shop local and enjoy dining specials across The Villages Town Squares."
+    },
+    {
+      "title": "Hometown Market",
+      "location": "Brownwood Paddock Square / Town Squares",
       "time": "9:00 AM - 2:00 PM",
-      "details": "Local produce, crafts, and live acoustic sets"
+      "details": "Browse local vendors, fresh produce, and artisan goods (check seasonal schedule)."
     }
   ],
   "news": [
     {
-      "title": "Sample Headline \u2014 Replaced Automatically by n8n at 5:30 AM",
-      "link": "https://www.villages-news.com/",
-      "pubDate": "2026-12-19",
-      "snippet": "Once your n8n workflow runs, live local headlines from Villages-News appear here automatically."
+      "title": "Make a note about changes to trash collection over Christmas holiday in The Villages",
+      "link": "https://www.villages-news.com/2026/12/19/make-a-note-about-changes-to-trash-collection-over-christmas-holiday-in-the-villages/",
+      "pubDate": "Sat, 19 Dec 2026 19:00:27 +0000",
+      "snippet": "Make a note about changes to trash collection over Christmas holiday in The Villages."
+    },
+    {
+      "title": "God will have the final say in tragic death of Villager attacked over fender bender",
+      "link": "https://www.villages-news.com/2026/12/19/god-will-have-the-final-say-in-tragic-death-of-villager-attacked-over-fender-bender/",
+      "pubDate": "Sat, 19 Dec 2026 18:00:09 +0000",
+      "snippet": "A Villager can’t make sense of the jury’s acquittal after an altercation at a country club claimed a Villager’s life."
+    },
+    {
+      "title": "Joseph Edward Young",
+      "link": "https://www.villages-news.com/2026/12/19/joseph-edward-young/",
+      "pubDate": "Sat, 19 Dec 2026 17:15:53 +0000",
+      "snippet": "Joseph Young enjoyed NASCAR racing, University of Kentucky Wildcat basketball, Christmas home decorating, and community service. Always an animal lover, cats we"
+    },
+    {
+      "title": "Rick Scott moves to block China from buying American farmland",
+      "link": "https://www.villages-news.com/2026/12/19/rick-scott-moves-to-block-china-from-buying-american-farmland/",
+      "pubDate": "Sat, 19 Dec 2026 17:00:44 +0000",
+      "snippet": "U.S. Sen. Rick Scott is taking aim at foreign adversaries buying up American agricultural land."
+    },
+    {
+      "title": "Margie Hutchinson",
+      "link": "https://www.villages-news.com/2026/12/19/margie-hutchinson/",
+      "pubDate": "Sat, 19 Dec 2026 16:15:22 +0000",
+      "snippet": "Margie Hutchinson embraced the active lifestyle and recreational opportunities of The Villages, making lasting friendships and enjoying the community."
+    },
+    {
+      "title": "Draining the ponds doesn’t make sense",
+      "link": "https://www.villages-news.com/2026/12/19/draining-the-ponds-doesnt-make-sense/",
+      "pubDate": "Sat, 19 Dec 2026 16:00:38 +0000",
+      "snippet": "A Villager says it doesn’t make sense to drain the ponds as we spend plenty of months with them at very low levels."
     }
   ],
   "communityNotes": {
-    "golfAndRec": "Check DistrictGov.org for daily golf course maintenance & pool updates.",
-    "trafficAndGates": "Normal traffic flow along Morse Blvd and CR 466."
+    "golfAndRec": "Draining the ponds doesn’t make sense",
+    "trafficAndGates": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
   }
 }
