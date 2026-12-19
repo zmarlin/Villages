@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T18:56:08.193Z",
+  "generatedAt": "2026-12-19T19:01:57.361Z",
   "weather": {
     "high": 61,
     "low": 44,
@@ -45,6 +45,12 @@
   ],
   "news": [
     {
+      "title": "Make a note about changes to trash collection over Christmas holiday in The Villages",
+      "link": "https://www.villages-news.com/2026/12/19/make-a-note-about-changes-to-trash-collection-over-christmas-holiday-in-the-villages/",
+      "pubDate": "Sat, 19 Dec 2026 19:00:27 +0000",
+      "snippet": "Make a note about changes to trash collection over Christmas holiday in The Villages.\nRead more: Make a note about changes to trash collection over Christmas ho"
+    },
+    {
       "title": "God will have the final say in tragic death of Villager attacked over fender bender",
       "link": "https://www.villages-news.com/2026/12/19/god-will-have-the-final-say-in-tragic-death-of-villager-attacked-over-fender-bender/",
       "pubDate": "Sat, 19 Dec 2026 18:00:09 +0000",
@@ -73,12 +79,6 @@
       "link": "https://www.villages-news.com/2026/12/19/draining-the-ponds-doesnt-make-sense/",
       "pubDate": "Sat, 19 Dec 2026 16:00:38 +0000",
       "snippet": "A Villager says it doesn’t make sense to drain the ponds as we spend plenty of months with them at very low levels.\nRead more: Draining the ponds doesn’t make s"
-    },
-    {
-      "title": "Dolores Mae Serdar",
-      "link": "https://www.villages-news.com/2026/12/19/dolores-mae-serdar/",
-      "pubDate": "Sat, 19 Dec 2026 15:15:50 +0000",
-      "snippet": "Dolores Serdar had a lifetime of stories, adventures, friendships, and love. She will be remembered fondly by all who knew her and deeply missed by the family w"
     }
   ],
   "communityNotes": {
