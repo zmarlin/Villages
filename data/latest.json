@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:30:00Z",
+  "weather": {
+    "high": 61,
+    "low": 41,
+    "rainChance": 10,
+    "windMph": 11,
+    "condition": "Partly cloudy and crisp"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Live Music (5:00 PM - 9:00 PM)",
+      "notes": "Evening square performance"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Live Music (5:00 PM - 9:00 PM)",
+      "notes": "Market Square waterfront stage"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Live Music (5:00 PM - 9:00 PM)",
+      "notes": "Paddock Square stage"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Live Music (5:00 PM - 9:00 PM)",
+      "notes": "The Market at Sawgrass Grove"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Weekend Farmers & Artisan Market",
+      "location": "Brownwood Paddock Square",
+      "time": "9:00 AM - 2:00 PM",
+      "details": "Local produce, crafts, and live acoustic sets"
+    }
+  ],
+  "news": [
+    {
+      "title": "Sample Headline \u2014 Replaced Automatically by n8n at 5:30 AM",
+      "link": "https://www.villages-news.com/",
+      "pubDate": "2026-12-19",
+      "snippet": "Once your n8n workflow runs, live local headlines from Villages-News appear here automatically."
+    }
+  ],
+  "communityNotes": {
+    "golfAndRec": "Check DistrictGov.org for daily golf course maintenance & pool updates.",
+    "trafficAndGates": "Normal traffic flow along Morse Blvd and CR 466."
+  }
+}
