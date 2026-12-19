@@ -1,4 +1,4 @@
-const CACHE_NAME = 'villages-daily-v2';
+sw,js - const CACHE_NAME = 'villages-daily-v2';
 const APP_SHELL = [
   './',
   './index.html',
