@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T13:06:01.821Z",
+  "generatedAt": "2026-12-19T13:29:24.076Z",
   "weather": {
     "high": 60,
     "low": 44,
@@ -28,6 +28,11 @@
       "square": "Sawgrass Grove",
       "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
       "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
+    },
+    {
+      "square": "Eastport",
+      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
+      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
     }
   ],
   "squareEvents": [
@@ -39,6 +44,12 @@
     }
   ],
   "news": [
+    {
+      "title": "Brenda Joyce Reynolds Stephens",
+      "link": "https://www.villages-news.com/2026/12/19/brenda-joyce-reynolds-stephens/",
+      "pubDate": "Sat, 19 Dec 2026 13:15:31 +0000",
+      "snippet": "Brenda Stephens' life was filled with family, love, and memories that will forever be treasured by those who knew her.\nRead more: Brenda Joyce Reynolds Stephens"
+    },
     {
       "title": "Golf courses to remain closed indefinitely in wake of heavy rain",
       "link": "https://www.villages-news.com/2026/12/19/golf-courses-to-remain-closed-indefinitely-in-wake-of-heavy-rain/",
@@ -68,12 +79,6 @@
       "link": "https://www.villages-news.com/2026/12/18/wife-arrested-after-another-boozy-brawl-at-home-in-the-villages/",
       "pubDate": "Fri, 18 Dec 2026 23:00:59 +0000",
       "snippet": "A 74-year-old woman in the Village of Duval was arrested early Friday after allegedly punching her husband in the face during a drunken argument.\nRead more: Wif"
-    },
-    {
-      "title": "Driver who hit landscaper in 2025 in The Villages back in trouble",
-      "link": "https://www.villages-news.com/2026/12/18/driver-who-hit-landscaper-in-2025-in-the-villages-back-in-trouble/",
-      "pubDate": "Fri, 18 Dec 2026 22:30:15 +0000",
-      "snippet": "A man who got off with probation after a hit-and-run crash in 2025 that injured a landscaper in The Villages is back in trouble.\nRead more: Driver who hit lands"
     }
   ],
   "communityNotes": {
