@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T19:08:34.544Z",
+  "generatedAt": "2026-12-19T19:18:12.439Z",
   "weather": {
     "high": 61,
     "low": 44,
@@ -11,28 +11,28 @@
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
-      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
+      "act": "Rocky and The Rollers",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
-      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
+      "act": "Sheila &#038; The Sound",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
-      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
+      "act": "40 Years 2 Late",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
-      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
+      "act": "Greg Warren Trio 12pm-3pm | DeadLanders 5pm-9pm",
+      "notes": "12:00 PM - 9:00 PM"
     },
     {
       "square": "Eastport",
-      "act": "Live Square Entertainment (5:00 PM - 9:00 PM)",
-      "notes": "Check TheVillagesEntertainment.com for tonight's lineup"
+      "act": "CLUB CTRL Feat. DJ Lu-S",
+      "notes": "5:00 PM - 9:00 PM"
     }
   ],
   "squareEvents": [
