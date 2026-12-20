@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:30:37.023Z",
+  "weather": {
+    "high": 61,
+    "low": 40,
+    "rainChance": 1,
+    "windMph": 10,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "The Fire Rhythms Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Scooter The DJ",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Hacksaw Hamlin",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "NextGen",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "Greg Warren Band",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
+    }
+  ],
+  "news": [
+    {
+      "title": "Horses in The Villages debate whether the grass is greener over the fence",
+      "link": "https://www.villages-news.com/2026/12/19/horses-in-the-villages-debate-whether-the-grass-is-greener-over-the-fence/",
+      "pubDate": "Sun, 20 Dec 2026 02:29:33 +0000",
+      "snippet": "During a friendly discussion, one of these Villages horses wonders what to do when you're perfectly content, but your mate keeps telling you how much greener th"
+    },
+    {
+      "title": "Villager remembering her own hard times steps in to help in deed compliance case",
+      "link": "https://www.villages-news.com/2026/12/19/villager-remembering-her-own-hard-times-steps-in-to-help-in-deed-compliance-case/",
+      "pubDate": "Sat, 19 Dec 2026 23:59:23 +0000",
+      "snippet": "A Villager who has not forgotten her own hard times has stepped in to help a son struggling with a deed compliance case in Florida’s Friendliest Hometown."
+    },
+    {
+      "title": "Villager accused of killing husband with help of teen lover has shown ‘no emotion’",
+      "link": "https://www.villages-news.com/2026/12/19/villager-accused-of-killing-husband-with-help-of-teen-lover-has-shown-no-emotion/",
+      "pubDate": "Sat, 19 Dec 2026 23:30:39 +0000",
+      "snippet": "A Villager accused of killing her husband with the help of her teen lover has shown “no emotion” and has been “polite and cooperative” since her arrest."
+    },
+    {
+      "title": "The Villages officially honored as platinum-level friendly place for bicyclists",
+      "link": "https://www.villages-news.com/2026/12/19/the-villages-officially-honored-as-platinum-level-friendly-place-for-bicyclists/",
+      "pubDate": "Sat, 19 Dec 2026 23:00:05 +0000",
+      "snippet": "The Villages has been recognized as a platinum-level bicycle-friendly community by the League of American Bicyclists, earning the national advocacy group's high"
+    },
+    {
+      "title": "Sumter County a shining star in Duke Energy’s surging solar strategy",
+      "link": "https://www.villages-news.com/2026/12/19/sumter-county-a-shining-star-in-duke-energys-brightening-solar-strategy/",
+      "pubDate": "Sat, 19 Dec 2026 22:30:03 +0000",
+      "snippet": "Sumter County has emerged as a cornerstone of Duke Energy Florida’s expanding solar network, with two major facilities already online and a third slated to brea"
+    },
+    {
+      "title": "Ohio holiday traveler takes detour to local jail after packing illicit item for her trip",
+      "link": "https://www.villages-news.com/2026/12/19/ohio-holiday-traveler-takes-detour-to-local-jail-after-packing-illicit-item-for-her-trip/",
+      "pubDate": "Sat, 19 Dec 2026 22:00:20 +0000",
+      "snippet": "An Ohio woman’s holiday trip south took a detour to the Sumter County Detention Center after she allegedly packed a methamphetamine pipe in her luggage."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Even the Republicans are getting sick of Trump",
+      "link": "https://www.villages-news.com/2026/12/19/even-the-republicans-are-getting-sick-of-trump/",
+      "pubDate": "Sat, 19 Dec 2026 20:00:42 +0000",
+      "snippet": "Villager Ed McGinty thinks the Epstein veto override in Congress is a clear sign that even the Republicans are getting sick of President Trump."
+    },
+    {
+      "title": "God will have the final say in tragic death of Villager attacked over fender bender",
+      "link": "https://www.villages-news.com/2026/12/19/god-will-have-the-final-say-in-tragic-death-of-villager-attacked-over-fender-bender/",
+      "pubDate": "Sat, 19 Dec 2026 18:00:09 +0000",
+      "snippet": "A Villager can’t make sense of the jury’s acquittal after an altercation at a country club claimed a Villager’s life."
+    },
+    {
+      "title": "Draining the ponds doesn’t make sense",
+      "link": "https://www.villages-news.com/2026/12/19/draining-the-ponds-doesnt-make-sense/",
+      "pubDate": "Sat, 19 Dec 2026 16:00:38 +0000",
+      "snippet": "A Villager says it doesn’t make sense to drain the ponds as we spend plenty of months with them at very low levels."
+    },
+    {
+      "title": "Is Villager acquitted in fatal altercation embarrassed to show his face at country club?",
+      "link": "https://www.villages-news.com/2026/12/19/is-villager-acquitted-in-fatal-altercation-embarrassed-to-show-his-face-at-country-club/",
+      "pubDate": "Sat, 19 Dec 2026 14:00:47 +0000",
+      "snippet": "A reader wonders if a Villager acquitted in a fatal altercation at a country club is embarrassed to return there."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Joseph Edward Young",
+      "link": "https://www.villages-news.com/2026/12/19/joseph-edward-young/",
+      "pubDate": "Sat, 19 Dec 2026 17:15:53 +0000",
+      "snippet": "Joseph Young enjoyed NASCAR racing, University of Kentucky Wildcat basketball, Christmas home decorating, and community service. Always an animal lover, cats we"
+    },
+    {
+      "title": "Margie Hutchinson",
+      "link": "https://www.villages-news.com/2026/12/19/margie-hutchinson/",
+      "pubDate": "Sat, 19 Dec 2026 16:15:22 +0000",
+      "snippet": "Margie Hutchinson embraced the active lifestyle and recreational opportunities of The Villages, making lasting friendships and enjoying the community."
+    },
+    {
+      "title": "Dolores Mae Serdar",
+      "link": "https://www.villages-news.com/2026/12/19/dolores-mae-serdar/",
+      "pubDate": "Sat, 19 Dec 2026 15:15:50 +0000",
+      "snippet": "Dolores Serdar had a lifetime of stories, adventures, friendships, and love. She will be remembered fondly by all who knew her and deeply missed by the family w"
+    },
+    {
+      "title": "Tina Renee Lipps",
+      "link": "https://www.villages-news.com/2026/12/19/tina-renee-lipps/",
+      "pubDate": "Sat, 19 Dec 2026 14:15:00 +0000",
+      "snippet": "Tina Lipps will be remembered as a kindhearted, fun-loving, and full of youthful spirit. Her bright spirit and the love she shared will remain in the hearts of "
+    },
+    {
+      "title": "Brenda Joyce Reynolds Stephens",
+      "link": "https://www.villages-news.com/2026/12/19/brenda-joyce-reynolds-stephens/",
+      "pubDate": "Sat, 19 Dec 2026 13:15:31 +0000",
+      "snippet": "Brenda Stephens' life was filled with family, love, and memories that will forever be treasured by those who knew her."
+    }
+  ],
+  "communityNotes": {
+    "golfAndRec": "Check DistrictGov.org for daily golf course maintenance & pool updates.",
+    "trafficAndGates": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
+  }
+}
