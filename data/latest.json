@@ -1,99 +1,93 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T19:56:43.758Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:30:37.023Z",
   "weather": {
     "high": 61,
-    "low": 44,
-    "rainChance": 0,
-    "windMph": 14,
+    "low": 40,
+    "rainChance": 1,
+    "windMph": 10,
     "condition": "Overcast"
   },
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Rocky and The Rollers",
+      "act": "The Fire Rhythms Band",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "Sheila &#038; The Sound",
+      "act": "Scooter The DJ",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "40 Years 2 Late",
+      "act": "Hacksaw Hamlin",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Greg Warren Trio 12pm-3pm | DeadLanders 5pm-9pm",
-      "notes": "12:00 PM - 9:00 PM"
+      "act": "NextGen",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Eastport",
-      "act": "CLUB CTRL Feat. DJ Lu-S",
+      "act": "Greg Warren Band",
       "notes": "5:00 PM - 9:00 PM"
     }
   ],
   "squareEvents": [
     {
-      "title": "Hometown Market",
-      "location": "Brownwood Paddock Square",
-      "time": "9:00 AM - 1:00 PM",
-      "details": "Weekly outdoor market with local produce, baked goods, wellness items, and artisan vendors."
-    },
-    {
-      "title": "Shop & Dine Saturdays",
+      "title": "No Scheduled Daytime Square Markets Today",
       "location": "Town Squares",
       "time": "All Day",
-      "details": "Shop local boutiques and enjoy seasonal dining specials across The Villages Town Squares."
-    },
-    {
-      "title": "Classic Car Cruise-In",
-      "location": "Spanish Springs Town Square",
-      "time": "4:00 PM - 9:00 PM",
-      "details": "Monthly showcase of classic cars 30 years or older with live music and food vendors."
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
     }
   ],
   "news": [
     {
-      "title": "Make a note about changes to trash collection over Christmas holiday in The Villages",
-      "link": "https://www.villages-news.com/2026/12/19/make-a-note-about-changes-to-trash-collection-over-christmas-holiday-in-the-villages/",
-      "pubDate": "Sat, 19 Dec 2026 19:00:27 +0000",
-      "snippet": "Make a note about changes to trash collection over Christmas holiday in The Villages."
+      "title": "Horses in The Villages debate whether the grass is greener over the fence",
+      "link": "https://www.villages-news.com/2026/12/19/horses-in-the-villages-debate-whether-the-grass-is-greener-over-the-fence/",
+      "pubDate": "Sun, 20 Dec 2026 02:29:33 +0000",
+      "snippet": "During a friendly discussion, one of these Villages horses wonders what to do when you're perfectly content, but your mate keeps telling you how much greener th"
     },
     {
-      "title": "Rick Scott moves to block China from buying American farmland",
-      "link": "https://www.villages-news.com/2026/12/19/rick-scott-moves-to-block-china-from-buying-american-farmland/",
-      "pubDate": "Sat, 19 Dec 2026 17:00:44 +0000",
-      "snippet": "U.S. Sen. Rick Scott is taking aim at foreign adversaries buying up American agricultural land."
+      "title": "Villager remembering her own hard times steps in to help in deed compliance case",
+      "link": "https://www.villages-news.com/2026/12/19/villager-remembering-her-own-hard-times-steps-in-to-help-in-deed-compliance-case/",
+      "pubDate": "Sat, 19 Dec 2026 23:59:23 +0000",
+      "snippet": "A Villager who has not forgotten her own hard times has stepped in to help a son struggling with a deed compliance case in Florida’s Friendliest Hometown."
     },
     {
-      "title": "Villagers from Mallory Square ring the bell for Salvation Army red kettle",
-      "link": "https://www.villages-news.com/2026/12/19/villagers-from-mallory-square-ring-the-bell-for-salvation-army-red-kettle/",
-      "pubDate": "Sat, 19 Dec 2026 15:00:10 +0000",
-      "snippet": "John and Annette Thomson of the Village of Mallory Square are doing their part to spread holiday cheer. Share your holiday photos at news@villages-news.com."
+      "title": "Villager accused of killing husband with help of teen lover has shown ‘no emotion’",
+      "link": "https://www.villages-news.com/2026/12/19/villager-accused-of-killing-husband-with-help-of-teen-lover-has-shown-no-emotion/",
+      "pubDate": "Sat, 19 Dec 2026 23:30:39 +0000",
+      "snippet": "A Villager accused of killing her husband with the help of her teen lover has shown “no emotion” and has been “polite and cooperative” since her arrest."
     },
     {
-      "title": "Investigators visit Glenbrook home after Villager and teen lover charged in husband’s murder",
-      "link": "https://www.villages-news.com/2026/12/18/investigators-visit-glenbrook-home-after-villager-and-teen-lover-charged-in-husbands-murder/",
-      "pubDate": "Fri, 18 Dec 2026 23:59:46 +0000",
-      "snippet": "Investigators were at a home in The Villages on Friday as they work to unravel the sordid death of a 67-year-old man allegedly killed by his wife and her teenag"
+      "title": "The Villages officially honored as platinum-level friendly place for bicyclists",
+      "link": "https://www.villages-news.com/2026/12/19/the-villages-officially-honored-as-platinum-level-friendly-place-for-bicyclists/",
+      "pubDate": "Sat, 19 Dec 2026 23:00:05 +0000",
+      "snippet": "The Villages has been recognized as a platinum-level bicycle-friendly community by the League of American Bicyclists, earning the national advocacy group's high"
     },
     {
-      "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash",
-      "link": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
-      "pubDate": "Fri, 18 Dec 2026 23:30:54 +0000",
-      "snippet": "An 83-year-old woman was critically injured in a Friday morning crash on U.S. Hwy. 441 in Lady Lake."
+      "title": "Sumter County a shining star in Duke Energy’s surging solar strategy",
+      "link": "https://www.villages-news.com/2026/12/19/sumter-county-a-shining-star-in-duke-energys-brightening-solar-strategy/",
+      "pubDate": "Sat, 19 Dec 2026 22:30:03 +0000",
+      "snippet": "Sumter County has emerged as a cornerstone of Duke Energy Florida’s expanding solar network, with two major facilities already online and a third slated to brea"
     },
     {
-      "title": "Wife arrested after another boozy brawl at home in The Villages",
-      "link": "https://www.villages-news.com/2026/12/18/wife-arrested-after-another-boozy-brawl-at-home-in-the-villages/",
-      "pubDate": "Fri, 18 Dec 2026 23:00:59 +0000",
-      "snippet": "A 74-year-old woman in the Village of Duval was arrested early Friday after allegedly punching her husband in the face during a drunken argument."
+      "title": "Ohio holiday traveler takes detour to local jail after packing illicit item for her trip",
+      "link": "https://www.villages-news.com/2026/12/19/ohio-holiday-traveler-takes-detour-to-local-jail-after-packing-illicit-item-for-her-trip/",
+      "pubDate": "Sat, 19 Dec 2026 22:00:20 +0000",
+      "snippet": "An Ohio woman’s holiday trip south took a detour to the Sumter County Detention Center after she allegedly packed a methamphetamine pipe in her luggage."
     }
   ],
   "lettersAndOpinions": [
+    {
+      "title": "Even the Republicans are getting sick of Trump",
+      "link": "https://www.villages-news.com/2026/12/19/even-the-republicans-are-getting-sick-of-trump/",
+      "pubDate": "Sat, 19 Dec 2026 20:00:42 +0000",
+      "snippet": "Villager Ed McGinty thinks the Epstein veto override in Congress is a clear sign that even the Republicans are getting sick of President Trump."
+    },
     {
       "title": "God will have the final say in tragic death of Villager attacked over fender bender",
       "link": "https://www.villages-news.com/2026/12/19/god-will-have-the-final-say-in-tragic-death-of-villager-attacked-over-fender-bender/",
@@ -110,7 +104,7 @@
       "title": "Is Villager acquitted in fatal altercation embarrassed to show his face at country club?",
       "link": "https://www.villages-news.com/2026/12/19/is-villager-acquitted-in-fatal-altercation-embarrassed-to-show-his-face-at-country-club/",
       "pubDate": "Sat, 19 Dec 2026 14:00:47 +0000",
-      "snippet": "A reader wonders if a Village acquitted in a fatal altercation at a country club is embarrassed to return there."
+      "snippet": "A reader wonders if a Villager acquitted in a fatal altercation at a country club is embarrassed to return there."
     }
   ],
   "obituaries": [
@@ -146,7 +140,7 @@
     }
   ],
   "communityNotes": {
-    "golfAndRec": "Golf courses to remain closed indefinitely in wake of heavy rain",
+    "golfAndRec": "Check DistrictGov.org for daily golf course maintenance & pool updates.",
     "trafficAndGates": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
   }
 }
