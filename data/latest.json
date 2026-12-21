@@ -1,12 +1,12 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T10:30:38.034Z",
+  "generatedAt": "2026-12-21T11:49:54.563Z",
   "weather": {
-    "high": 66,
+    "high": 64,
     "low": 54,
-    "rainChance": 35,
+    "rainChance": 36,
     "windMph": 8,
-    "condition": "Partly cloudy"
+    "condition": "Overcast"
   },
   "nightlyEntertainment": [
     {
@@ -51,16 +51,10 @@
       "snippet": "An early morning aerial view captured the sun coming up over a scenic stretch of the Hogeye Pathway and surrounding waterways in The Villages. Thanks to Ronnie "
     },
     {
-      "title": "Official opposes $39,000 study to build ‘sidewalk to nowhere’ in The Villages",
-      "link": "https://www.villages-news.com/2026/12/20/official-opposes-39000-study-to-build-sidewalk-to-nowhere-in-the-villages/",
-      "pubDate": "Sun, 20 Dec 2026 23:59:00 +0000",
-      "snippet": "An official is not happy that the Amenity Authority Committee is moving ahead with a $39,000 study for the possible construction of “a sidewalk to nowhere.”"
-    },
-    {
-      "title": "New retail/medical development coming to County Road 466A",
-      "link": "https://www.villages-news.com/2026/12/20/new-retail-medical-development-coming-to-county-road-466a/",
-      "pubDate": "Sun, 20 Dec 2026 23:00:33 +0000",
-      "snippet": "A new mixed-use retail and medical development is in the works along the busy County Road 466A corridor in Fruitland Park, just outside The Villages."
+      "title": "Villager loses driver’s license after crashing her golf cart",
+      "link": "https://www.villages-news.com/2026/12/20/villager-loses-drivers-license-after-crashing-her-golf-cart/",
+      "pubDate": "Sun, 20 Dec 2026 23:30:17 +0000",
+      "snippet": "A Villager who was injured in a golf cart crash earlier this year has lost her driver’s license."
     },
     {
       "title": "Man nabbed with beer and tequila loses license after arrest in The Villages",
@@ -79,6 +73,12 @@
       "link": "https://www.villages-news.com/2026/12/20/friends-gather-in-village-of-glenview-to-celebrate-christmas-spirit/",
       "pubDate": "Sun, 20 Dec 2026 19:00:55 +0000",
       "snippet": "Good friends from across Florida’s Friendliest Hometown gathered Dec. 14 to celebrate the season at a Christmas party hosted by Scott and Emma McDonald."
+    },
+    {
+      "title": "Wildwood man riding bicycle refuses breath test during DUI investigation",
+      "link": "https://www.villages-news.com/2026/12/20/wildwood-man-riding-bicycle-refuses-breath-test-during-dui-investigation/",
+      "pubDate": "Sun, 20 Dec 2026 17:00:10 +0000",
+      "snippet": "A Wildwood man has pleaded not guilty after he was allegedly caught riding a bicycle while intoxicated in Belleview."
     }
   ],
   "lettersAndOpinions": [
@@ -139,8 +139,32 @@
       "snippet": "Ranee Barber traveled around the world, she fell in love with the ocean. She had many friends and touched the lives of many people."
     }
   ],
-  "communityNotes": {
-    "golfAndRec": "Villager loses driver’s license after crashing her golf cart • Villagers can still enjoy a trip to the pool over Christmas holidays • Olympia Recreation Center sports pool will be closed for pressure washing",
-    "trafficAndGates": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
-  }
+  "golfAndRec": [
+    {
+      "title": "Villagers can still enjoy a trip to the pool over Christmas holidays",
+      "link": "https://www.villages-news.com/2026/12/20/villagers-can-still-enjoy-a-trip-to-the-pool-over-christmas-holidays/",
+      "pubDate": "Sun, 20 Dec 2026 21:00:00 +0000",
+      "snippet": "Though many offices and recreation centers will close for Christmas, residents in Florida’s Friendliest Hometown will still be able to take a dip in the pool or"
+    },
+    {
+      "title": "Olympia Recreation Center sports pool will be closed for pressure washing",
+      "link": "https://www.villages-news.com/2026/12/20/olympia-recreation-center-sports-pool-will-be-closed-for-pressure-washing/",
+      "pubDate": "Sun, 20 Dec 2026 15:00:12 +0000",
+      "snippet": "The Olympia Recreation Center sports pool will be closed for pressure washing. Mark your calendar."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "Official opposes $39,000 study to build ‘sidewalk to nowhere’ in The Villages",
+      "link": "https://www.villages-news.com/2026/12/20/official-opposes-39000-study-to-build-sidewalk-to-nowhere-in-the-villages/",
+      "pubDate": "Sun, 20 Dec 2026 23:59:00 +0000",
+      "snippet": "An official is not happy that the Amenity Authority Committee is moving ahead with a $39,000 study for the possible construction of “a sidewalk to nowhere.”"
+    },
+    {
+      "title": "New retail/medical development coming to County Road 466A",
+      "link": "https://www.villages-news.com/2026/12/20/new-retail-medical-development-coming-to-county-road-466a/",
+      "pubDate": "Sun, 20 Dec 2026 23:00:33 +0000",
+      "snippet": "A new mixed-use retail and medical development is in the works along the busy County Road 466A corridor in Fruitland Park, just outside The Villages."
+    }
+  ]
 }
