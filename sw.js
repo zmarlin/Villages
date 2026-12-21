@@ -1,4 +1,4 @@
-sw,js - const CACHE_NAME = 'villages-daily-v2';
+const CACHE_NAME = 'villages-daily-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -27,8 +27,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Network-first for daily JSON files so fresh 5:30 AM updates load immediately when online,
-  // falling back to cached JSON when offline.
+  // 1. Network-first for daily JSON files so fresh 5:30 AM updates load immediately
   if (url.pathname.endsWith('.json') && url.pathname.includes('/data/')) {
     event.respondWith(
       fetch(event.request)
@@ -42,7 +41,26 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first for app shell & icons so the app opens instantly even in airplane mode
+  // 2. Network-first for HTML pages (index.html / root) so UI updates deploy immediately,
+  // falling back to cached HTML when offline.
+  if (
+    event.request.mode === 'navigate' ||
+    url.pathname.endsWith('/') ||
+    url.pathname.endsWith('/index.html')
+  ) {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          return response;
+        })
+        .catch(() => caches.match(event.request) || caches.match('./index.html'))
+    );
+    return;
+  }
+
+  // 3. Cache-first for icons & manifest so static assets load instantly offline
   event.respondWith(
     caches.match(event.request).then((cached) => {
       return cached || fetch(event.request).then((response) => {
