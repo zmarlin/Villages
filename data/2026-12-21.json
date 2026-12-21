@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T11:49:54.563Z",
+  "weather": {
+    "high": 64,
+    "low": 54,
+    "rainChance": 36,
+    "windMph": 8,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Paradise",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Pavani&#8217;s Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Think Big Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Boozy Bingo",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "The Rundown Band",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Club Car Show",
+      "location": "Lake Sumter Landing / Brownwood Paddock Square",
+      "time": "5:00 PM - 8:00 PM",
+      "details": "Local car club showcase alongside nightly square entertainment (check TheVillagesEntertainment.com for active clubs)."
+    }
+  ],
+  "news": [
+    {
+      "title": "Morning sun breaks over the winding Hogeye Pathway in The Villages",
+      "link": "https://www.villages-news.com/2026/12/20/morning-sun-breaks-over-the-winding-hogeye-pathway-in-the-villages/",
+      "pubDate": "Mon, 21 Dec 2026 00:04:02 +0000",
+      "snippet": "An early morning aerial view captured the sun coming up over a scenic stretch of the Hogeye Pathway and surrounding waterways in The Villages. Thanks to Ronnie "
+    },
+    {
+      "title": "Villager loses driver’s license after crashing her golf cart",
+      "link": "https://www.villages-news.com/2026/12/20/villager-loses-drivers-license-after-crashing-her-golf-cart/",
+      "pubDate": "Sun, 20 Dec 2026 23:30:17 +0000",
+      "snippet": "A Villager who was injured in a golf cart crash earlier this year has lost her driver’s license."
+    },
+    {
+      "title": "Man nabbed with beer and tequila loses license after arrest in The Villages",
+      "link": "https://www.villages-news.com/2026/12/20/man-nabbed-with-beer-and-tequila-loses-license-after-arrest-in-the-villages/",
+      "pubDate": "Sun, 20 Dec 2026 22:30:21 +0000",
+      "snippet": "A man who was nabbed with beer and tequila in his pickup truck in The Villages has lost his driver’s license."
+    },
+    {
+      "title": "Holiday will impact trash collection schedules in The Villages",
+      "link": "https://www.villages-news.com/2026/12/20/holiday-will-impact-trash-collection-schedules-in-the-villages/",
+      "pubDate": "Sun, 20 Dec 2026 22:00:27 +0000",
+      "snippet": "The District Office has released information about trash pickup over the Christmas holiday."
+    },
+    {
+      "title": "Friends gather in Village of Glenview to celebrate Christmas spirit",
+      "link": "https://www.villages-news.com/2026/12/20/friends-gather-in-village-of-glenview-to-celebrate-christmas-spirit/",
+      "pubDate": "Sun, 20 Dec 2026 19:00:55 +0000",
+      "snippet": "Good friends from across Florida’s Friendliest Hometown gathered Dec. 14 to celebrate the season at a Christmas party hosted by Scott and Emma McDonald."
+    },
+    {
+      "title": "Wildwood man riding bicycle refuses breath test during DUI investigation",
+      "link": "https://www.villages-news.com/2026/12/20/wildwood-man-riding-bicycle-refuses-breath-test-during-dui-investigation/",
+      "pubDate": "Sun, 20 Dec 2026 17:00:10 +0000",
+      "snippet": "A Wildwood man has pleaded not guilty after he was allegedly caught riding a bicycle while intoxicated in Belleview."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Be prepared for digital doomsday",
+      "link": "https://www.villages-news.com/2026/12/20/be-prepared-for-digital-doomsday/",
+      "pubDate": "Sun, 20 Dec 2026 20:00:48 +0000",
+      "snippet": "Many experts are warning of a digital doomsday, yet far too many Americans are sloughing it off."
+    },
+    {
+      "title": "We need a little holiday spirit for the Morse Boulevard Bridge",
+      "link": "https://www.villages-news.com/2026/12/20/we-need-a-little-holiday-spirit-for-the-morse-boulevard-bridge/",
+      "pubDate": "Sun, 20 Dec 2026 18:00:38 +0000",
+      "snippet": "A resident thinks a little holiday spirit is needed at the Morse Boulevard Bridge."
+    },
+    {
+      "title": "We shouldn’t turn Community Watch into the Rat Patrol",
+      "link": "https://www.villages-news.com/2026/12/20/we-shouldnt-turn-community-watch-into-the-rat-patrol/",
+      "pubDate": "Sun, 20 Dec 2026 16:00:19 +0000",
+      "snippet": "A Villager is leery of a suggestion that Community Watch be turned into the Rat Patrol."
+    },
+    {
+      "title": "Big man getting away with manslaughter makes mockery of The Villages",
+      "link": "https://www.villages-news.com/2026/12/20/big-man-getting-away-with-manslaughter-makes-mockery-of-the-villages/",
+      "pubDate": "Sun, 20 Dec 2026 14:00:08 +0000",
+      "snippet": "A Villager believes a resident’s acquittal has made a mockery of The Villages."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Robert Roddy Lloyd",
+      "link": "https://www.villages-news.com/2026/12/20/robert-roddy-lloyd/",
+      "pubDate": "Sun, 20 Dec 2026 17:15:38 +0000",
+      "snippet": "Robert Lloyd was an avid snow skier and his summers were spent on the water. He was a life member of the Antique and Classic Boat Society he participated in man"
+    },
+    {
+      "title": "Henry R. Becker",
+      "link": "https://www.villages-news.com/2026/12/20/henry-r-becker/",
+      "pubDate": "Sun, 20 Dec 2026 16:15:33 +0000",
+      "snippet": "Henry Becker's happiest days were spent skiing with his family in Canada, out West, and with his wife in the European Alps. He was also an avid tennis player an"
+    },
+    {
+      "title": "Charles DeLuca",
+      "link": "https://www.villages-news.com/2026/12/20/charles-deluca/",
+      "pubDate": "Sun, 20 Dec 2026 15:15:04 +0000",
+      "snippet": "Charles DeLuca's favorite memories centered on watching his son ride, traveling throughout the Northeast for weekly horse shows, and spending time at the farm."
+    },
+    {
+      "title": "William John Doran",
+      "link": "https://www.villages-news.com/2026/12/20/william-john-doran/",
+      "pubDate": "Sun, 20 Dec 2026 14:15:36 +0000",
+      "snippet": "William Doran and his wife enjoyed being aunt & uncle to all their nieces and nephews. They traveled extensively through the states of the US and many countries"
+    },
+    {
+      "title": "Ranee Mary Edith Barber",
+      "link": "https://www.villages-news.com/2026/12/20/ranee-mary-edith-barber/",
+      "pubDate": "Sun, 20 Dec 2026 13:15:40 +0000",
+      "snippet": "Ranee Barber traveled around the world, she fell in love with the ocean. She had many friends and touched the lives of many people."
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Villagers can still enjoy a trip to the pool over Christmas holidays",
+      "link": "https://www.villages-news.com/2026/12/20/villagers-can-still-enjoy-a-trip-to-the-pool-over-christmas-holidays/",
+      "pubDate": "Sun, 20 Dec 2026 21:00:00 +0000",
+      "snippet": "Though many offices and recreation centers will close for Christmas, residents in Florida’s Friendliest Hometown will still be able to take a dip in the pool or"
+    },
+    {
+      "title": "Olympia Recreation Center sports pool will be closed for pressure washing",
+      "link": "https://www.villages-news.com/2026/12/20/olympia-recreation-center-sports-pool-will-be-closed-for-pressure-washing/",
+      "pubDate": "Sun, 20 Dec 2026 15:00:12 +0000",
+      "snippet": "The Olympia Recreation Center sports pool will be closed for pressure washing. Mark your calendar."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "Official opposes $39,000 study to build ‘sidewalk to nowhere’ in The Villages",
+      "link": "https://www.villages-news.com/2026/12/20/official-opposes-39000-study-to-build-sidewalk-to-nowhere-in-the-villages/",
+      "pubDate": "Sun, 20 Dec 2026 23:59:00 +0000",
+      "snippet": "An official is not happy that the Amenity Authority Committee is moving ahead with a $39,000 study for the possible construction of “a sidewalk to nowhere.”"
+    },
+    {
+      "title": "New retail/medical development coming to County Road 466A",
+      "link": "https://www.villages-news.com/2026/12/20/new-retail-medical-development-coming-to-county-road-466a/",
+      "pubDate": "Sun, 20 Dec 2026 23:00:33 +0000",
+      "snippet": "A new mixed-use retail and medical development is in the works along the busy County Road 466A corridor in Fruitland Park, just outside The Villages."
+    }
+  ]
+}

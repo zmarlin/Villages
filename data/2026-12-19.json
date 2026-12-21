@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T19:26:46.620Z",
+  "generatedAt": "2026-12-19T19:56:43.758Z",
   "weather": {
     "high": 61,
     "low": 44,
@@ -37,16 +37,22 @@
   ],
   "squareEvents": [
     {
+      "title": "Hometown Market",
+      "location": "Brownwood Paddock Square",
+      "time": "9:00 AM - 1:00 PM",
+      "details": "Weekly outdoor market with local produce, baked goods, wellness items, and artisan vendors."
+    },
+    {
       "title": "Shop & Dine Saturdays",
       "location": "Town Squares",
       "time": "All Day",
-      "details": "Shop local and enjoy dining specials across The Villages Town Squares."
+      "details": "Shop local boutiques and enjoy seasonal dining specials across The Villages Town Squares."
     },
     {
-      "title": "Hometown Market",
-      "location": "Brownwood Paddock Square / Town Squares",
-      "time": "9:00 AM - 2:00 PM",
-      "details": "Browse local vendors, fresh produce, and artisan goods (check seasonal schedule)."
+      "title": "Classic Car Cruise-In",
+      "location": "Spanish Springs Town Square",
+      "time": "4:00 PM - 9:00 PM",
+      "details": "Monthly showcase of classic cars 30 years or older with live music and food vendors."
     }
   ],
   "news": [
@@ -57,22 +63,62 @@
       "snippet": "Make a note about changes to trash collection over Christmas holiday in The Villages."
     },
     {
+      "title": "Rick Scott moves to block China from buying American farmland",
+      "link": "https://www.villages-news.com/2026/12/19/rick-scott-moves-to-block-china-from-buying-american-farmland/",
+      "pubDate": "Sat, 19 Dec 2026 17:00:44 +0000",
+      "snippet": "U.S. Sen. Rick Scott is taking aim at foreign adversaries buying up American agricultural land."
+    },
+    {
+      "title": "Villagers from Mallory Square ring the bell for Salvation Army red kettle",
+      "link": "https://www.villages-news.com/2026/12/19/villagers-from-mallory-square-ring-the-bell-for-salvation-army-red-kettle/",
+      "pubDate": "Sat, 19 Dec 2026 15:00:10 +0000",
+      "snippet": "John and Annette Thomson of the Village of Mallory Square are doing their part to spread holiday cheer. Share your holiday photos at news@villages-news.com."
+    },
+    {
+      "title": "Investigators visit Glenbrook home after Villager and teen lover charged in husband’s murder",
+      "link": "https://www.villages-news.com/2026/12/18/investigators-visit-glenbrook-home-after-villager-and-teen-lover-charged-in-husbands-murder/",
+      "pubDate": "Fri, 18 Dec 2026 23:59:46 +0000",
+      "snippet": "Investigators were at a home in The Villages on Friday as they work to unravel the sordid death of a 67-year-old man allegedly killed by his wife and her teenag"
+    },
+    {
+      "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash",
+      "link": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
+      "pubDate": "Fri, 18 Dec 2026 23:30:54 +0000",
+      "snippet": "An 83-year-old woman was critically injured in a Friday morning crash on U.S. Hwy. 441 in Lady Lake."
+    },
+    {
+      "title": "Wife arrested after another boozy brawl at home in The Villages",
+      "link": "https://www.villages-news.com/2026/12/18/wife-arrested-after-another-boozy-brawl-at-home-in-the-villages/",
+      "pubDate": "Fri, 18 Dec 2026 23:00:59 +0000",
+      "snippet": "A 74-year-old woman in the Village of Duval was arrested early Friday after allegedly punching her husband in the face during a drunken argument."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
       "title": "God will have the final say in tragic death of Villager attacked over fender bender",
       "link": "https://www.villages-news.com/2026/12/19/god-will-have-the-final-say-in-tragic-death-of-villager-attacked-over-fender-bender/",
       "pubDate": "Sat, 19 Dec 2026 18:00:09 +0000",
       "snippet": "A Villager can’t make sense of the jury’s acquittal after an altercation at a country club claimed a Villager’s life."
     },
     {
+      "title": "Draining the ponds doesn’t make sense",
+      "link": "https://www.villages-news.com/2026/12/19/draining-the-ponds-doesnt-make-sense/",
+      "pubDate": "Sat, 19 Dec 2026 16:00:38 +0000",
+      "snippet": "A Villager says it doesn’t make sense to drain the ponds as we spend plenty of months with them at very low levels."
+    },
+    {
+      "title": "Is Villager acquitted in fatal altercation embarrassed to show his face at country club?",
+      "link": "https://www.villages-news.com/2026/12/19/is-villager-acquitted-in-fatal-altercation-embarrassed-to-show-his-face-at-country-club/",
+      "pubDate": "Sat, 19 Dec 2026 14:00:47 +0000",
+      "snippet": "A reader wonders if a Village acquitted in a fatal altercation at a country club is embarrassed to return there."
+    }
+  ],
+  "obituaries": [
+    {
       "title": "Joseph Edward Young",
       "link": "https://www.villages-news.com/2026/12/19/joseph-edward-young/",
       "pubDate": "Sat, 19 Dec 2026 17:15:53 +0000",
       "snippet": "Joseph Young enjoyed NASCAR racing, University of Kentucky Wildcat basketball, Christmas home decorating, and community service. Always an animal lover, cats we"
-    },
-    {
-      "title": "Rick Scott moves to block China from buying American farmland",
-      "link": "https://www.villages-news.com/2026/12/19/rick-scott-moves-to-block-china-from-buying-american-farmland/",
-      "pubDate": "Sat, 19 Dec 2026 17:00:44 +0000",
-      "snippet": "U.S. Sen. Rick Scott is taking aim at foreign adversaries buying up American agricultural land."
     },
     {
       "title": "Margie Hutchinson",
@@ -81,14 +127,26 @@
       "snippet": "Margie Hutchinson embraced the active lifestyle and recreational opportunities of The Villages, making lasting friendships and enjoying the community."
     },
     {
-      "title": "Draining the ponds doesn’t make sense",
-      "link": "https://www.villages-news.com/2026/12/19/draining-the-ponds-doesnt-make-sense/",
-      "pubDate": "Sat, 19 Dec 2026 16:00:38 +0000",
-      "snippet": "A Villager says it doesn’t make sense to drain the ponds as we spend plenty of months with them at very low levels."
+      "title": "Dolores Mae Serdar",
+      "link": "https://www.villages-news.com/2026/12/19/dolores-mae-serdar/",
+      "pubDate": "Sat, 19 Dec 2026 15:15:50 +0000",
+      "snippet": "Dolores Serdar had a lifetime of stories, adventures, friendships, and love. She will be remembered fondly by all who knew her and deeply missed by the family w"
+    },
+    {
+      "title": "Tina Renee Lipps",
+      "link": "https://www.villages-news.com/2026/12/19/tina-renee-lipps/",
+      "pubDate": "Sat, 19 Dec 2026 14:15:00 +0000",
+      "snippet": "Tina Lipps will be remembered as a kindhearted, fun-loving, and full of youthful spirit. Her bright spirit and the love she shared will remain in the hearts of "
+    },
+    {
+      "title": "Brenda Joyce Reynolds Stephens",
+      "link": "https://www.villages-news.com/2026/12/19/brenda-joyce-reynolds-stephens/",
+      "pubDate": "Sat, 19 Dec 2026 13:15:31 +0000",
+      "snippet": "Brenda Stephens' life was filled with family, love, and memories that will forever be treasured by those who knew her."
     }
   ],
   "communityNotes": {
-    "golfAndRec": "Draining the ponds doesn’t make sense",
+    "golfAndRec": "Golf courses to remain closed indefinitely in wake of heavy rain",
     "trafficAndGates": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
   }
 }
