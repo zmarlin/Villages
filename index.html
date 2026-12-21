@@ -1,4 +1,4 @@
-index.html - <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -113,6 +113,22 @@ index.html - <!DOCTYPE html>
     .item:last-child { border-bottom: none; padding-bottom: 0; }
     .item-title { font-weight: 700; }
     .item-meta { font-size: 0.92rem; color: var(--muted); }
+    .note-group { padding: 10px 0; border-bottom: 1px solid #eef2f0; }
+    .note-group:last-child { border-bottom: none; padding-bottom: 0; }
+    .note-label {
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .note-subitem {
+      padding: 6px 0 6px 10px;
+      border-left: 3px solid #d8e5de;
+      margin-bottom: 8px;
+    }
+    .note-subitem:last-child { margin-bottom: 0; }
     a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
     .status { text-align: center; padding: 24px; color: var(--muted); }
@@ -162,6 +178,39 @@ index.html - <!DOCTYPE html>
       return new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
     }
 
+    function renderNoteEntries(entries, legacyString, fallbackText) {
+      if (Array.isArray(entries) && entries.length > 0) {
+        return entries.map(entry => `
+          <div class="note-subitem">
+            <div class="item-title">
+              ${entry.link
+                ? `<a href="${entry.link}" target="_blank" rel="noopener">${entry.title}</a>`
+                : entry.title}
+            </div>
+            ${entry.snippet ? `<div class="item-meta">${entry.snippet}</div>` : ""}
+          </div>
+        `).join("");
+      }
+
+      if (typeof legacyString === "string" && legacyString.trim()) {
+        return `<div>${legacyString}</div>`;
+      }
+
+      return `<div class="item-meta">${fallbackText}</div>`;
+    }
+
+    function renderArticleList(list, emptyText) {
+      if (!Array.isArray(list) || list.length === 0) {
+        return `<p>${emptyText}</p>`;
+      }
+      return list.map(n => `
+        <div class="item">
+          <div class="item-title"><a href="${n.link}" target="_blank" rel="noopener">${n.title}</a></div>
+          ${n.snippet ? `<div class="item-meta">${n.snippet}...</div>` : ""}
+        </div>
+      `).join("");
+    }
+
     async function loadRundown(dateStr = null) {
       app.innerHTML = `<div class="status">Loading rundown${dateStr ? " for " + dateStr : ""}...</div>`;
       const cacheKey = dateStr ? `rundown_${dateStr}` : "rundown_latest";
@@ -200,7 +249,21 @@ index.html - <!DOCTYPE html>
       const ent = d.nightlyEntertainment || [];
       const ev = d.squareEvents || [];
       const news = d.news || [];
-      const notes = d.communityNotes || {};
+      const opinions = d.lettersAndOpinions || [];
+      const obits = d.obituaries || [];
+      const legacyNotes = d.communityNotes || {};
+
+      const golfHtml = renderNoteEntries(
+        d.golfAndRec,
+        legacyNotes.golfAndRec,
+        "Normal operations."
+      );
+
+      const trafficHtml = renderNoteEntries(
+        d.trafficAndGates,
+        legacyNotes.trafficAndGates,
+        "No major advisories."
+      );
 
       app.innerHTML = `
         <div class="card">
@@ -240,20 +303,35 @@ index.html - <!DOCTYPE html>
         </div>
 
         <div class="card">
-          <h2>📰 Villages Local News</h2>
-          ${news.map(n => `
-            <div class="item">
-              <div class="item-title"><a href="${n.link}" target="_blank" rel="noopener">${n.title}</a></div>
-              ${n.snippet ? `<div class="item-meta">${n.snippet}...</div>` : ""}
-            </div>
-          `).join("") || "<p>No news headlines loaded.</p>"}
+          <h2>⛳ Recreation, Golf & Traffic Notes</h2>
+          <div class="note-group">
+            <div class="note-label">Golf & Recreation</div>
+            ${golfHtml}
+          </div>
+          <div class="note-group">
+            <div class="note-label">Traffic & Gates</div>
+            ${trafficHtml}
+          </div>
         </div>
 
         <div class="card">
-          <h2>⛳ Recreation, Golf & Traffic Notes</h2>
-          <div class="item"><strong>Golf & Rec:</strong> ${notes.golfAndRec || "Normal operations."}</div>
-          <div class="item"><strong>Traffic & Gates:</strong> ${notes.trafficAndGates || "No major advisories."}</div>
+          <h2>📰 Villages Local News</h2>
+          ${renderArticleList(news, "No news headlines loaded.")}
         </div>
+
+        ${opinions.length > 0 ? `
+          <div class="card">
+            <h2>💬 Letters & Opinions</h2>
+            ${renderArticleList(opinions, "")}
+          </div>
+        ` : ""}
+
+        ${obits.length > 0 ? `
+          <div class="card">
+            <h2>🕊️ Obituaries</h2>
+            ${renderArticleList(obits, "")}
+          </div>
+        ` : ""}
       `;
     }
 
