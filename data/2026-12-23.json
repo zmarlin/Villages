@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T10:30:37.439Z",
+  "weather": {
+    "high": 78,
+    "low": 66,
+    "rainChance": 32,
+    "windMph": 16,
+    "condition": "Partly cloudy"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Live Effect",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Clark Barrios Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Johnny Wild &#038; The Delights",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Gravity Parade",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "The Voodoo Gypsies",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
+    }
+  ],
+  "news": [
+    {
+      "title": "Bald eagle commands the skies above The Villages",
+      "link": "https://www.villages-news.com/2026/12/22/bald-eagle-commands-the-skies-above-the-villages/",
+      "pubDate": "Wed, 23 Dec 2026 00:55:58 +0000",
+      "snippet": "There's no mistaking who owns the airspace. Caught mid-bank against a spotless Florida sky, this adult American bald eagle makes a sharp pass overhead, showing "
+    },
+    {
+      "title": "Villager who won villa in divorce on losing end of neighborly welcome",
+      "link": "https://www.villages-news.com/2026/12/22/villager-who-won-villa-in-divorce-on-losing-end-of-neighborly-welcome/",
+      "pubDate": "Tue, 22 Dec 2026 23:59:40 +0000",
+      "snippet": "A Villager who won a villa in a divorce has been on the losing end of a neighborly welcome here in Florida’s Friendliest Hometown."
+    },
+    {
+      "title": "Neighbor lodges complaint about deteriorating condition of dead Villager’s home",
+      "link": "https://www.villages-news.com/2026/12/22/neighbor-lodges-complaint-about-deteriorating-condition-of-dead-villagers-home/",
+      "pubDate": "Tue, 22 Dec 2026 23:45:21 +0000",
+      "snippet": "A complaint from a neighbor about the deteriorating condition of a deceased Villager’s home in the Village of Mira Mesa went before a deed compliance hearing Mo"
+    },
+    {
+      "title": "Christmas comes early for Middleton couple struggling with yard work as baby arrives",
+      "link": "https://www.villages-news.com/2026/12/22/christmas-comes-early-for-middleton-couple-facing-deed-compliance-fine-over-weeds/",
+      "pubDate": "Tue, 22 Dec 2026 23:30:34 +0000",
+      "snippet": "A Middleton couple caught a much-needed break Monday in a deed compliance case over overgrown weeds—just one day after welcoming a new baby."
+    },
+    {
+      "title": "DeLadies of DeLuna stage holiday party with ‘Enchanted Forest’ theme",
+      "link": "https://www.villages-news.com/2026/12/22/deladies-of-deluna-stage-holiday-party-with-enchanted-forest-theme/",
+      "pubDate": "Tue, 22 Dec 2026 22:00:39 +0000",
+      "snippet": "The DeLadies of DeLuna celebrated the season in style Sunday night, staging their third annual holiday party with an “Enchanted Forest” theme."
+    },
+    {
+      "title": "Sinkhole opens up on roadway in neighborhood in The Villages",
+      "link": "https://www.villages-news.com/2026/12/22/sinkhole-opens-up-on-roadway-in-neighborhood-in-the-villages/",
+      "pubDate": "Tue, 22 Dec 2026 19:55:12 +0000",
+      "snippet": "A sinkhole opened up Tuesday morning on a neighborhood street in The Villages."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Legislation will help protect Floridians from risk of flooding",
+      "link": "https://www.villages-news.com/2026/12/22/legislation-will-help-protect-floridians-from-risk-of-flooding/",
+      "pubDate": "Tue, 22 Dec 2026 22:30:03 +0000",
+      "snippet": "Congressman Daniel Webster reports on legislation aimed at protecting Floridians from the risk of flooding."
+    },
+    {
+      "title": "Harold Schwartz knew how to run The Villages",
+      "link": "https://www.villages-news.com/2026/12/22/harold-schwartz-knew-how-to-run-the-villages/",
+      "pubDate": "Tue, 22 Dec 2026 18:00:16 +0000",
+      "snippet": "A longtime Villager looks back with fondness on the time when Harold Schwartz was running The Villages."
+    },
+    {
+      "title": "Responding to Letter to the Editor about Amendment 3 and county taxes",
+      "link": "https://www.villages-news.com/2026/12/22/responding-to-letter-to-the-editor-about-amendment-3-and-county-taxes/",
+      "pubDate": "Tue, 22 Dec 2026 16:00:16 +0000",
+      "snippet": "A Villager wants to set the record straight on Amendment 3 and county taxes."
+    },
+    {
+      "title": "Villager shocked at ‘hostility’ of golf staff when he asked questions about closures",
+      "link": "https://www.villages-news.com/2026/12/22/villager-claims-he-was-shocked-at-hostility-of-golf-staff-when-he-asked-questions-about-closures/",
+      "pubDate": "Tue, 22 Dec 2026 14:00:35 +0000",
+      "snippet": "A Villager claims he was shocked at the “hostility” of the golf staff when he asked questions about closures in the wake of heavy rain."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Virginia Dian Newland",
+      "link": "https://www.villages-news.com/2026/12/22/virginia-dian-newland/",
+      "pubDate": "Tue, 22 Dec 2026 16:15:00 +0000",
+      "snippet": "Virginia Newland made life-long friends and was an active member of the First Christian Church participating in women's groups and the choir. She also was a mem"
+    },
+    {
+      "title": "Richard Goodnough",
+      "link": "https://www.villages-news.com/2026/12/22/richard-goodnough/",
+      "pubDate": "Tue, 22 Dec 2026 15:15:31 +0000",
+      "snippet": "Richard Goodnough enjoyed woodworking and making furniture for his family, golf, cruising, and he never passed up an opportunity for a good game of cribbage."
+    },
+    {
+      "title": "Mary E. Pettinos",
+      "link": "https://www.villages-news.com/2026/12/22/mary-e-pettinos/",
+      "pubDate": "Tue, 22 Dec 2026 14:15:39 +0000",
+      "snippet": "Mary Pettinos loved to share her passions with others. A perfect day for Muff might include a long walk on the beach with a friend or family member (no matter t"
+    },
+    {
+      "title": "Lindell Ray Petty",
+      "link": "https://www.villages-news.com/2026/12/22/lindell-ray-petty/",
+      "pubDate": "Tue, 22 Dec 2026 13:15:15 +0000",
+      "snippet": "Lindell Petty was friendly, loving, and hardworking man who was loved by everyone he met. He enjoyed spending time with his family, woodworking, and buying and "
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-23",
+      "snippet": "Official recreation center closures, pool maintenance, and District updates."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "Armed road rager arrested after allegedly ramming car on Florida Turnpike",
+      "link": "https://www.villages-news.com/2026/12/22/armed-road-rager-arrested-after-allegedly-ramming-car-on-florida-turnpike/",
+      "pubDate": "Tue, 22 Dec 2026 23:00:25 +0000",
+      "snippet": "A road rage suspect allegedly rammed another driver’s car and shoved a handgun in his face during a road rage confrontation on the Florida Turnpike in Wildwood."
+    },
+    {
+      "title": "Tennessee man facing child porn charge arrested near Morse Gate",
+      "link": "https://www.villages-news.com/2026/12/22/tennessee-man-facing-child-porn-charge-arrested-near-morse-gate/",
+      "pubDate": "Tue, 22 Dec 2026 21:00:13 +0000",
+      "snippet": "A Tennessee man who was out on bond in a Lake County child pornography case was arrested early Sunday morning on drug charges near the Morse Gate in The Village"
+    }
+  ]
+}
