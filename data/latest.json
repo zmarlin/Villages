@@ -1,164 +1,158 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T10:30:37.634Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T10:30:37.439Z",
   "weather": {
-    "high": 71,
-    "low": 58,
-    "rainChance": 34,
-    "windMph": 13,
-    "condition": "Overcast"
+    "high": 78,
+    "low": 66,
+    "rainChance": 32,
+    "windMph": 16,
+    "condition": "Partly cloudy"
   },
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Slickwood Trio",
+      "act": "Live Effect",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "Second Slice",
+      "act": "Clark Barrios Band",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "Stella Beat",
+      "act": "Johnny Wild &#038; The Delights",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Trivia Tuesday",
-      "notes": "12:00 PM - 2:00 PM"
+      "act": "Gravity Parade",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Eastport",
-      "act": "Studio 77",
+      "act": "The Voodoo Gypsies",
       "notes": "5:00 PM - 9:00 PM"
     }
   ],
   "squareEvents": [
     {
-      "title": "Trivia Tuesday",
-      "location": "Sawgrass Grove",
-      "time": "12:00 PM - 2:00 PM",
-      "details": "Free daytime trivia session at Sawgrass Grove (no ticket required)."
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
     }
   ],
   "news": [
     {
-      "title": "Official testifies he’s getting ‘10 calls a week’ about Villager’s problem property",
-      "link": "https://www.villages-news.com/2026/12/21/official-testifies-hes-getting-10-calls-a-week-about-villagers-problem-property/",
-      "pubDate": "Mon, 21 Dec 2026 23:59:37 +0000",
-      "snippet": "An elected official testified that he has been receiving “10 calls a week” about a Villager’s home that has been the source of neighborhood scorn for years"
+      "title": "Bald eagle commands the skies above The Villages",
+      "link": "https://www.villages-news.com/2026/12/22/bald-eagle-commands-the-skies-above-the-villages/",
+      "pubDate": "Wed, 23 Dec 2026 00:55:58 +0000",
+      "snippet": "There's no mistaking who owns the airspace. Caught mid-bank against a spotless Florida sky, this adult American bald eagle makes a sharp pass overhead, showing "
     },
     {
-      "title": "Villager who lost home in 2022 blaze arrested on DUI charge",
-      "link": "https://www.villages-news.com/2026/12/21/villager-who-lost-home-in-2022-blaze-arrested-on-dui-charge/",
-      "pubDate": "Mon, 21 Dec 2026 23:45:37 +0000",
-      "snippet": "A Villager who lost a home in a dramatic blaze in 2022 has been arrested on a charge of driving under the influence. James P. Noonan, 70, who lives at 3000 Lura"
+      "title": "Villager who won villa in divorce on losing end of neighborly welcome",
+      "link": "https://www.villages-news.com/2026/12/22/villager-who-won-villa-in-divorce-on-losing-end-of-neighborly-welcome/",
+      "pubDate": "Tue, 22 Dec 2026 23:59:40 +0000",
+      "snippet": "A Villager who won a villa in a divorce has been on the losing end of a neighborly welcome here in Florida’s Friendliest Hometown."
     },
     {
-      "title": "Son feeling heat to get inoperable cars out of Mom’s driveway in The Villages",
-      "link": "https://www.villages-news.com/2026/12/21/son-feeling-heat-to-get-inoperable-cars-out-of-moms-driveway-in-the-villages/",
-      "pubDate": "Mon, 21 Dec 2026 23:30:44 +0000",
-      "snippet": "A Villager’s son has been given 10 days to either get valid tags on his inoperable vehicles or haul them out of his mother’s driveway on the Historic Side of Th"
+      "title": "Neighbor lodges complaint about deteriorating condition of dead Villager’s home",
+      "link": "https://www.villages-news.com/2026/12/22/neighbor-lodges-complaint-about-deteriorating-condition-of-dead-villagers-home/",
+      "pubDate": "Tue, 22 Dec 2026 23:45:21 +0000",
+      "snippet": "A complaint from a neighbor about the deteriorating condition of a deceased Villager’s home in the Village of Mira Mesa went before a deed compliance hearing Mo"
     },
     {
-      "title": "Villager’s oft-arrested son probably won’t be home for Christmas",
-      "link": "https://www.villages-news.com/2026/12/21/villagers-oft-arrested-son-probably-wont-be-home-for-christmas/",
-      "pubDate": "Mon, 21 Dec 2026 22:30:56 +0000",
-      "snippet": "The oft-arrested son of a long-suffering 88-year-old Villager is back behind bars and probably won’t be home for Christmas after a K-9 traffic stop early Saturd"
+      "title": "Christmas comes early for Middleton couple struggling with yard work as baby arrives",
+      "link": "https://www.villages-news.com/2026/12/22/christmas-comes-early-for-middleton-couple-facing-deed-compliance-fine-over-weeds/",
+      "pubDate": "Tue, 22 Dec 2026 23:30:34 +0000",
+      "snippet": "A Middleton couple caught a much-needed break Monday in a deed compliance case over overgrown weeds—just one day after welcoming a new baby."
     },
     {
-      "title": "Teen climbs into vehicle’s backseat in effort to avoid arrest",
-      "link": "https://www.villages-news.com/2026/12/21/teen-climbs-into-vehicles-backseat-in-effort-to-avoid-arrest/",
-      "pubDate": "Mon, 21 Dec 2026 22:00:33 +0000",
-      "snippet": "A teenage driver climbed into the backseat of her vehicle during a traffic stop in Wildwood in an unsuccessful attempt to avoid arrest."
+      "title": "DeLadies of DeLuna stage holiday party with ‘Enchanted Forest’ theme",
+      "link": "https://www.villages-news.com/2026/12/22/deladies-of-deluna-stage-holiday-party-with-enchanted-forest-theme/",
+      "pubDate": "Tue, 22 Dec 2026 22:00:39 +0000",
+      "snippet": "The DeLadies of DeLuna celebrated the season in style Sunday night, staging their third annual holiday party with an “Enchanted Forest” theme."
     },
     {
-      "title": "Brazilian to be turned over to ICE after hauling unsecured load",
-      "link": "https://www.villages-news.com/2026/12/21/brazilian-to-be-turned-over-to-ice-after-hauling-unsecured-load/",
-      "pubDate": "Mon, 21 Dec 2026 21:00:07 +0000",
-      "snippet": "A Brazilian man is facing a hold by U.S. Immigration and Customs Enforcement after he was pulled over in Wildwood for hauling an unsecured load."
+      "title": "Sinkhole opens up on roadway in neighborhood in The Villages",
+      "link": "https://www.villages-news.com/2026/12/22/sinkhole-opens-up-on-roadway-in-neighborhood-in-the-villages/",
+      "pubDate": "Tue, 22 Dec 2026 19:55:12 +0000",
+      "snippet": "A sinkhole opened up Tuesday morning on a neighborhood street in The Villages."
     }
   ],
   "lettersAndOpinions": [
     {
-      "title": "Don’t be the recipient of an unexpected ‘gift’ this holiday travel season",
-      "link": "https://www.villages-news.com/2026/12/21/dont-be-the-recipient-of-an-unexpected-gift-this-holiday-travel-season/",
-      "pubDate": "Mon, 21 Dec 2026 20:00:21 +0000",
-      "snippet": "The holiday season is a time of giving, but make sure you aren’t receiving a gift that’s uglier than a Christmas sweater."
+      "title": "Legislation will help protect Floridians from risk of flooding",
+      "link": "https://www.villages-news.com/2026/12/22/legislation-will-help-protect-floridians-from-risk-of-flooding/",
+      "pubDate": "Tue, 22 Dec 2026 22:30:03 +0000",
+      "snippet": "Congressman Daniel Webster reports on legislation aimed at protecting Floridians from the risk of flooding."
     },
     {
-      "title": "It’s great to see some unexpected kindness this Christmas season",
-      "link": "https://www.villages-news.com/2026/12/21/its-great-to-see-some-kindness-this-holiday-season/",
-      "pubDate": "Mon, 21 Dec 2026 18:00:13 +0000",
-      "snippet": "A reader enjoyed a story about a resident who showed some holiday spirit by offering her help."
+      "title": "Harold Schwartz knew how to run The Villages",
+      "link": "https://www.villages-news.com/2026/12/22/harold-schwartz-knew-how-to-run-the-villages/",
+      "pubDate": "Tue, 22 Dec 2026 18:00:16 +0000",
+      "snippet": "A longtime Villager looks back with fondness on the time when Harold Schwartz was running The Villages."
     },
     {
-      "title": "Any person running for political office should pass a basic civics test",
-      "link": "https://www.villages-news.com/2026/12/21/any-person-running-for-political-office-should-pass-a-basic-civics-test/",
-      "pubDate": "Mon, 21 Dec 2026 16:00:41 +0000",
-      "snippet": "A Villager believes any person running for political office should pass a basic civics test."
+      "title": "Responding to Letter to the Editor about Amendment 3 and county taxes",
+      "link": "https://www.villages-news.com/2026/12/22/responding-to-letter-to-the-editor-about-amendment-3-and-county-taxes/",
+      "pubDate": "Tue, 22 Dec 2026 16:00:16 +0000",
+      "snippet": "A Villager wants to set the record straight on Amendment 3 and county taxes."
     },
     {
-      "title": "We need to preserve library access in the north end of The Villages",
-      "link": "https://www.villages-news.com/2026/12/21/we-need-to-preserve-library-access-in-the-north-end-of-the-villages/",
-      "pubDate": "Mon, 21 Dec 2026 14:00:11 +0000",
-      "snippet": "A Villager says it is important to preserve library access in the northern part of The Villages. She offers a suggestion."
+      "title": "Villager shocked at ‘hostility’ of golf staff when he asked questions about closures",
+      "link": "https://www.villages-news.com/2026/12/22/villager-claims-he-was-shocked-at-hostility-of-golf-staff-when-he-asked-questions-about-closures/",
+      "pubDate": "Tue, 22 Dec 2026 14:00:35 +0000",
+      "snippet": "A Villager claims he was shocked at the “hostility” of the golf staff when he asked questions about closures in the wake of heavy rain."
     }
   ],
   "obituaries": [
     {
-      "title": "Trent Pierce",
-      "link": "https://www.villages-news.com/2026/12/21/trent-pierce/",
-      "pubDate": "Mon, 21 Dec 2026 17:15:51 +0000",
-      "snippet": "Trent Pierce was fun-loving and thoroughly enjoyed life. He loved going to Las Vegas with his wife Beth, and taking her to see his favorite 80’s bands. They lov"
+      "title": "Virginia Dian Newland",
+      "link": "https://www.villages-news.com/2026/12/22/virginia-dian-newland/",
+      "pubDate": "Tue, 22 Dec 2026 16:15:00 +0000",
+      "snippet": "Virginia Newland made life-long friends and was an active member of the First Christian Church participating in women's groups and the choir. She also was a mem"
     },
     {
-      "title": "Barbara Ann Kale",
-      "link": "https://www.villages-news.com/2026/12/21/barbara-ann-kale/",
-      "pubDate": "Mon, 21 Dec 2026 15:15:12 +0000",
-      "snippet": "Barbara Kale had a true creative spirit. She painted in watercolors, worked on a wide range of art projects, and found a new passion in diamond art, turning tho"
+      "title": "Richard Goodnough",
+      "link": "https://www.villages-news.com/2026/12/22/richard-goodnough/",
+      "pubDate": "Tue, 22 Dec 2026 15:15:31 +0000",
+      "snippet": "Richard Goodnough enjoyed woodworking and making furniture for his family, golf, cruising, and he never passed up an opportunity for a good game of cribbage."
     },
     {
-      "title": "Fred Plantz",
-      "link": "https://www.villages-news.com/2026/12/21/fred-plantz/",
-      "pubDate": "Mon, 21 Dec 2026 14:15:49 +0000",
-      "snippet": "Fred Plantz was a loving husband and adored the time he and his wife spent together. He will be deeply missed by his friends, and loved ones."
+      "title": "Mary E. Pettinos",
+      "link": "https://www.villages-news.com/2026/12/22/mary-e-pettinos/",
+      "pubDate": "Tue, 22 Dec 2026 14:15:39 +0000",
+      "snippet": "Mary Pettinos loved to share her passions with others. A perfect day for Muff might include a long walk on the beach with a friend or family member (no matter t"
     },
     {
-      "title": "Paul A. Ryan",
-      "link": "https://www.villages-news.com/2026/12/21/paul-a-ryan/",
-      "pubDate": "Mon, 21 Dec 2026 13:15:50 +0000",
-      "snippet": "Paul Ryan was a gifted storyteller with a wonderful sense of humor, Paul had a knack for making his stories longer and more colorful with each passing year. Pau"
+      "title": "Lindell Ray Petty",
+      "link": "https://www.villages-news.com/2026/12/22/lindell-ray-petty/",
+      "pubDate": "Tue, 22 Dec 2026 13:15:15 +0000",
+      "snippet": "Lindell Petty was friendly, loving, and hardworking man who was loved by everyone he met. He enjoyed spending time with his family, woodworking, and buying and "
     }
   ],
   "golfAndRec": [
     {
-      "title": "Villager arrested on DUI charge after crash near rec center",
-      "link": "https://www.villages-news.com/2026/12/21/villager-arrested-on-dui-charge-after-crash-near-rec-center/",
-      "pubDate": "Mon, 21 Dec 2026 23:00:35 +0000",
-      "snippet": "A Villager was arrested on a charge of driving under the influence after a vehicle crash Friday night near the Rohan Recreation Center."
-    },
-    {
-      "title": "Pileated woodpecker sighting near Lake Okahumpka Recreation Center",
-      "link": "https://www.villages-news.com/2026/12/21/pileated-woodpecker-sighting-near-lake-okahumpka-recreation-center/",
-      "pubDate": "Mon, 21 Dec 2026 21:00:43 +0000",
-      "snippet": "Although carpenter ants and other insects are usually her meals of choice, this beautiful pileated woodpecker is perfectly happy to go vegetarian when berries a"
-    },
-    {
-      "title": "Village of DeLuna couple serves up table tennis holiday party",
-      "link": "https://www.villages-news.com/2026/12/21/village-of-deluna-couple-serves-up-table-tennis-holiday-party/",
-      "pubDate": "Mon, 21 Dec 2026 15:00:14 +0000",
-      "snippet": "Members of The Villages Fun Fitness Table Tennis Club gathered recently to celebrate the season at a festive holiday party."
+      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-23",
+      "snippet": "Official recreation center closures, pool maintenance, and District updates."
     }
   ],
   "trafficAndGates": [
     {
-      "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
-      "link": "https://districtgov.org",
-      "pubDate": "2026-12-22",
-      "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
+      "title": "Armed road rager arrested after allegedly ramming car on Florida Turnpike",
+      "link": "https://www.villages-news.com/2026/12/22/armed-road-rager-arrested-after-allegedly-ramming-car-on-florida-turnpike/",
+      "pubDate": "Tue, 22 Dec 2026 23:00:25 +0000",
+      "snippet": "A road rage suspect allegedly rammed another driver’s car and shoved a handgun in his face during a road rage confrontation on the Florida Turnpike in Wildwood."
+    },
+    {
+      "title": "Tennessee man facing child porn charge arrested near Morse Gate",
+      "link": "https://www.villages-news.com/2026/12/22/tennessee-man-facing-child-porn-charge-arrested-near-morse-gate/",
+      "pubDate": "Tue, 22 Dec 2026 21:00:13 +0000",
+      "snippet": "A Tennessee man who was out on bond in a Lake County child pornography case was arrested early Sunday morning on drug charges near the Morse Gate in The Village"
     }
   ]
 }
