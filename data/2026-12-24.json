@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T10:30:37.492Z",
+  "weather": {
+    "high": 78,
+    "low": 49,
+    "rainChance": 67,
+    "windMph": 22,
+    "condition": "Rain showers"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Penta",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "The Highway 41 Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Blue Stone Circle",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Alan Ross Karaoke",
+      "notes": "12:00 PM - 2:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "CLUB CTRL Feat. DJ Lu-S",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
+    }
+  ],
+  "news": [
+    {
+      "title": "Sumter County to close Veterans Service Office due to Amendment 3",
+      "link": "https://www.villages-news.com/2026/12/23/sumter-county-to-close-veterans-service-office-due-to-amendment-3/",
+      "pubDate": "Wed, 23 Dec 2026 23:00:52 +0000",
+      "snippet": "Sumter County will begin phasing out its Veterans Service Office on Jan. 1, with the office slated to close in September 2027 as county officials brace for anti"
+    },
+    {
+      "title": "Wildwood woman caught with illicit pill during trespassing investigation",
+      "link": "https://www.villages-news.com/2026/12/23/wildwood-woman-caught-with-illicit-pill-during-trespassing-investigation/",
+      "pubDate": "Wed, 23 Dec 2026 22:30:47 +0000",
+      "snippet": "A Wildwood woman was arrested after a deputy investigating a trespassing call allegedly found a prescription-only pill and fentanyl-laced drug paraphernalia in "
+    },
+    {
+      "title": "Christmas holiday will impact some trash collection schedules in The Villages",
+      "link": "https://www.villages-news.com/2026/12/23/christmas-holiday-will-impact-some-trash-collection-schedules-in-the-villages/",
+      "pubDate": "Wed, 23 Dec 2026 22:00:00 +0000",
+      "snippet": "The Christmas holiday will impact some trash collection schedules in The Villages."
+    },
+    {
+      "title": "Dog parks in The Villages will remain open on Christmas Day",
+      "link": "https://www.villages-news.com/2026/12/23/dog-parks-in-the-villages-will-remain-open-on-christmas-day/",
+      "pubDate": "Wed, 23 Dec 2026 21:00:54 +0000",
+      "snippet": "Dog parks in The Villages will remain open on Christmas Day, even as indoor recreation facilities and District offices close for the holiday."
+    },
+    {
+      "title": "Intoxicated wife allegedly bites husband after skipping Home Depot appointment",
+      "link": "https://www.villages-news.com/2026/12/23/intoxicated-wife-allegedly-bites-husband-after-skipping-home-depot-appointment/",
+      "pubDate": "Wed, 23 Dec 2026 19:00:56 +0000",
+      "snippet": "A home-improvement errand turned into a domestic dustup at the Blue Parrot RV Park in Lady Lake after an Illinois native allegedly took a bite out of her husban"
+    },
+    {
+      "title": "Hit-and-run suspect spending holiday behind bars after skipping court date",
+      "link": "https://www.villages-news.com/2026/12/23/hit-and-run-suspect-spending-holiday-behind-bars-after-skipping-court-date/",
+      "pubDate": "Wed, 23 Dec 2026 15:00:20 +0000",
+      "snippet": "A 74-year-old Weirsdale man accused of fleeing the scene of a rollover crash that seriously injured a Lady Lake driver is back behind bars after skipping a cour"
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Fossil fuel industry has been trying to downplay climate change danger",
+      "link": "https://www.villages-news.com/2026/12/23/fossil-fuel-industry-has-been-trying-to-downplay-climate-change-danger/",
+      "pubDate": "Wed, 23 Dec 2026 20:00:14 +0000",
+      "snippet": "A Villager warns that the fossil fuel industry has been trying to downplay the danger of climate change."
+    },
+    {
+      "title": "It’s Christmas, so let’s be a little friendlier",
+      "link": "https://www.villages-news.com/2026/12/23/its-christmas-so-lets-be-a-little-friendlier/",
+      "pubDate": "Wed, 23 Dec 2026 18:00:32 +0000",
+      "snippet": "A snowbird believes we need to see a little more “friendliness” here in Florida’s Friendliest Hometown."
+    },
+    {
+      "title": "Are we seeing competent water management in The Villages?",
+      "link": "https://www.villages-news.com/2026/12/23/are-we-seeing-competent-water-management-in-the-villages/",
+      "pubDate": "Wed, 23 Dec 2026 16:00:32 +0000",
+      "snippet": "A Villager looks around at the sprinklers running nonstop and wonders about the competence of those in charge of water management here in Florida’s Friendliest "
+    },
+    {
+      "title": "Local governments must publish employee compensation on websites",
+      "link": "https://www.villages-news.com/2026/12/23/local-governments-must-publish-employee-compensation-on-websites/",
+      "pubDate": "Wed, 23 Dec 2026 14:00:52 +0000",
+      "snippet": "A Villager believes that a new law requiring local governments to publish staff salaries should be revealing."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "George Sebastian Hazzis III",
+      "link": "https://www.villages-news.com/2026/12/23/george-sebastian-hazzis-iii/",
+      "pubDate": "Wed, 23 Dec 2026 17:15:41 +0000",
+      "snippet": "George Hazzis III was an entrepreneur at heart, George took tremendous pride in the businesses he built, the relationships he formed, and the people he helped a"
+    },
+    {
+      "title": "James Donald Kennedy",
+      "link": "https://www.villages-news.com/2026/12/23/james-donald-kennedy/",
+      "pubDate": "Wed, 23 Dec 2026 16:15:42 +0000",
+      "snippet": "James Kennedy will be remembered for his larger-than-life personality, his unwavering determination, his adventurous spirit, and his ability to bring laughter t"
+    },
+    {
+      "title": "Joseph Camden",
+      "link": "https://www.villages-news.com/2026/12/23/joseph-camden/",
+      "pubDate": "Wed, 23 Dec 2026 15:15:43 +0000",
+      "snippet": "Joseph Camden had a wonderful sense of humor and will forever be remembered for his laughter, kindness, and dedication. He loved the Lord."
+    },
+    {
+      "title": "Laura Lorene Bird",
+      "link": "https://www.villages-news.com/2026/12/23/laura-lorene-bird/",
+      "pubDate": "Wed, 23 Dec 2026 14:15:55 +0000",
+      "snippet": "Laura Bird volunteered in the community in various ways including at her daughters’ schools. Laura enjoyed sewing, cooking, baking, reading and gardening."
+    },
+    {
+      "title": "Lawrence H. Burpee",
+      "link": "https://www.villages-news.com/2026/12/23/lawrence-h-burpee/",
+      "pubDate": "Wed, 23 Dec 2026 13:15:34 +0000",
+      "snippet": "Lawrence Burpee was an avid hunter and fisherman never getting enough of either. He was blessed with many friends. He enjoyed traveling and visited many great p"
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Inspector orders country club to throw out two cases of rain-damaged gloves",
+      "link": "https://www.villages-news.com/2026/12/23/inspector-orders-country-club-to-throw-out-two-cases-of-rain-damaged-gloves/",
+      "pubDate": "Wed, 23 Dec 2026 23:30:55 +0000",
+      "snippet": "A state inspector ordered a country club in The Villages to discard two cases of gloves after they were stored outside and soaked by rain."
+    },
+    {
+      "title": "Pastel sunrise greets early risers along the boardwalk at Lake Okahumpka Recreation Center",
+      "link": "https://www.villages-news.com/2026/12/23/pastel-sunrise-greets-early-risers-along-the-boardwalk-at-lake-okahumpka-recreation-center/",
+      "pubDate": "Wed, 23 Dec 2026 22:10:17 +0000",
+      "snippet": "Colorful kayaks line the wooden rack as pastel morning clouds and golden sunrise light wash over the boardwalk at Lake Okahumpka Recreation Center in The Villag"
+    },
+    {
+      "title": "Hometown Twirlers celebrate holidays and ninth anniversary at Lopez Country Club",
+      "link": "https://www.villages-news.com/2026/12/23/hometown-twirlers-celebrate-holidays-and-ninth-anniversary-at-lopez-country-club/",
+      "pubDate": "Wed, 23 Dec 2026 17:00:44 +0000",
+      "snippet": "The Hometown Twirlers had plenty to celebrate this season as the group gathered at Lopez Country Club. Share news of your holiday happenings at news@villages-ne"
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "State to pick up $2 million tab for bridge repair in The Villages",
+      "link": "https://www.villages-news.com/2026/12/23/state-to-pick-up-2-million-tab-for-bridge-repair-in-the-villages/",
+      "pubDate": "Wed, 23 Dec 2026 23:59:37 +0000",
+      "snippet": "The state will cover the cost of a major repair project on the Morse Boulevard bridge in The Villages after awarding Sumter County a more than $2 million grant."
+    }
+  ]
+}
