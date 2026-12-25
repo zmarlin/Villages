@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T10:30:37.355Z",
+  "weather": {
+    "high": 49,
+    "low": 37,
+    "rainChance": 18,
+    "windMph": 13,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Earth Beat",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Uncle Bob&#8217;s Rock Shop",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Scooter The DJ",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Zee-R Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "Savage Soul Band",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Club Car Show",
+      "location": "Lake Sumter Landing / Brownwood Paddock Square",
+      "time": "5:00 PM - 8:00 PM",
+      "details": "Local car club showcase alongside nightly square entertainment (check TheVillagesEntertainment.com for active clubs)."
+    }
+  ],
+  "news": [
+    {
+      "title": "Indiana snowbird spending Christmas behind bars after disobeying court order",
+      "link": "https://www.villages-news.com/2026/12/24/indiana-snowbird-spending-christmas-behind-bars-after-disobeying-court-order/",
+      "pubDate": "Thu, 24 Dec 2026 23:00:39 +0000",
+      "snippet": "A 66-year-old Indiana snowbird is spending Christmas in jail without bond after a judge revoked his release in a drunken driving case."
+    },
+    {
+      "title": "Golf cart driver lands on Santa’s naughty list with selfish parking at Winn-Dixie",
+      "link": "https://www.villages-news.com/2026/12/24/golf-cart-driver-lands-on-santas-naughty-list-with-selfish-parking-at-winn-dixie/",
+      "pubDate": "Thu, 24 Dec 2026 22:00:32 +0000",
+      "snippet": "Last-minute shopping for that holiday dinner? It's no excuse for Bad Parking! Share your Bad Parking photos with us at news@villages-news.com."
+    },
+    {
+      "title": "A festive look down Main Street from inside the Spanish Springs Christmas tree",
+      "link": "https://www.villages-news.com/2026/12/24/a-festive-look-down-main-street-from-inside-the-spanish-springs-christmas-tree/",
+      "pubDate": "Thu, 24 Dec 2026 21:35:03 +0000",
+      "snippet": "Framed by glittering red and gold ornaments, a view from inside the Spanish Springs Christmas tree looks straight down a wet, glowing Main Street in The Village"
+    },
+    {
+      "title": "Make note of trash schedule changes so you don’t get left holding the bag",
+      "link": "https://www.villages-news.com/2026/12/24/make-note-of-trash-schedule-changes-so-you-dont-get-left-holding-the-bag/",
+      "pubDate": "Thu, 24 Dec 2026 21:00:05 +0000",
+      "snippet": "The Christmas holiday will impact some trash collection schedules in The Villages."
+    },
+    {
+      "title": "Lady driver lands in jail after caught pulling trailer without license plate",
+      "link": "https://www.villages-news.com/2026/12/24/lady-driver-lands-in-jail-after-caught-pulling-trailer-without-license-plate/",
+      "pubDate": "Thu, 24 Dec 2026 19:00:29 +0000",
+      "snippet": "A Floral City woman landed in jail after a Sumter County sheriff's deputy spotted her pulling a trailer without a license plate."
+    },
+    {
+      "title": "Chain-smoking DUI suspect tries to cover up scent of alcohol",
+      "link": "https://www.villages-news.com/2026/12/24/chain-smoking-dui-suspect-tries-to-cover-up-scent-of-alcohol/",
+      "pubDate": "Thu, 24 Dec 2026 17:00:04 +0000",
+      "snippet": "A Summerfield man was arrested on a drunken driving charge after allegedly chain-smoking cigarettes during a traffic stop in Weirsdale in an apparent effort to "
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Merry Christmas from all of us at Villages-News.com",
+      "link": "https://www.villages-news.com/2026/12/24/merry-christmas-from-all-of-us-at-villages-news-com/",
+      "pubDate": "Thu, 24 Dec 2026 20:00:05 +0000",
+      "snippet": "As Christmas arrives in Florida's Friendliest Hometown, we want to take a moment to wish all of our readers a very Merry Christmas and a joyful holiday season."
+    },
+    {
+      "title": "Let’s see if our new congressman can stand up to Trump",
+      "link": "https://www.villages-news.com/2026/12/24/lets-see-if-our-new-congressman-can-stand-up-to-trump/",
+      "pubDate": "Thu, 24 Dec 2026 18:00:04 +0000",
+      "snippet": "A Villager is eager to see if our new congressman will stand up to President Trump."
+    },
+    {
+      "title": "Get rid of the gates or take back the roads",
+      "link": "https://www.villages-news.com/2026/12/24/get-rid-of-the-gates-or-take-back-the-roads/",
+      "pubDate": "Thu, 24 Dec 2026 16:00:36 +0000",
+      "snippet": "A Villager contends that The Villages should either get rid of the gates or take back the roads and make them private."
+    },
+    {
+      "title": "You have no problem criticizing President Trump",
+      "link": "https://www.villages-news.com/2026/12/24/you-have-no-problem-criticizing-president-trump/",
+      "pubDate": "Thu, 24 Dec 2026 14:00:27 +0000",
+      "snippet": "A Villager has a harsh message for Democrats in The Villages."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Kathryn E. Morelock",
+      "link": "https://www.villages-news.com/2026/12/24/kathryn-e-morelock/",
+      "pubDate": "Thu, 24 Dec 2026 17:15:41 +0000",
+      "snippet": "Kathryn Morelock was a Master Gardener and enjoyed playing golf and bridge."
+    },
+    {
+      "title": "Michael J. Cibulsky",
+      "link": "https://www.villages-news.com/2026/12/24/michael-j-cibulsky/",
+      "pubDate": "Thu, 24 Dec 2026 16:15:41 +0000",
+      "snippet": "Michael Cibulsky was very proud of his children and grandchildren and their accomplishments. He loved every chance he had to be with his family. He loved cars, "
+    },
+    {
+      "title": "Evelyn L. Fasano",
+      "link": "https://www.villages-news.com/2026/12/24/evelyn-l-fasano/",
+      "pubDate": "Thu, 24 Dec 2026 15:15:35 +0000",
+      "snippet": "Evelyn Fasano loved music, dancing, playing cards, bird watchingand cooking. Most of all, she cherished her children, grandchildren, and great grandchildren."
+    },
+    {
+      "title": "Jewel Kalin",
+      "link": "https://www.villages-news.com/2026/12/24/jewel-kalin/",
+      "pubDate": "Thu, 24 Dec 2026 14:15:57 +0000",
+      "snippet": "Jewel Kalin will be remembered for her strong faith, her devotion to family, her strong work ethic, her generosity to others and for her dedication and service "
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Holiday headache at country club prompts warning from inspector",
+      "link": "https://www.villages-news.com/2026/12/24/holiday-headache-at-country-club-prompts-warning-from-inspector/",
+      "pubDate": "Thu, 24 Dec 2026 23:30:23 +0000",
+      "snippet": "A holiday headache may have been brewing in the kitchen at Mallory Hill Country Club after a state inspector spotted a bottle of ibuprofen sitting on a food pre"
+    },
+    {
+      "title": "Limited recreation services to be offered in The Villages on day after Christmas",
+      "link": "https://www.villages-news.com/2026/12/24/limited-recreation-services-to-be-offered-in-the-villages-on-day-after-christmas/",
+      "pubDate": "Thu, 24 Dec 2026 22:30:29 +0000",
+      "snippet": "If you need guest services from the Recreation Department on the day after Christmas, some of those services will be available, but you need to get moving early"
+    },
+    {
+      "title": "Santa delivers exciting news about reopening of golf courses in The Villages",
+      "link": "https://www.villages-news.com/2026/12/24/santa-delivers-exciting-news-about-reopening-of-golf-courses-in-the-villages/",
+      "pubDate": "Thu, 24 Dec 2026 18:26:54 +0000",
+      "snippet": "Golfers in The Villages received an early Christmas present Thursday as District officials announced that dozens of executive golf courses will reopen next week"
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "BMW driver injured in Christmas Eve crash on County Road 466",
+      "link": "https://www.villages-news.com/2026/12/24/bmw-driver-injured-in-christmas-eve-crash-on-county-road-466/",
+      "pubDate": "Thu, 24 Dec 2026 23:59:47 +0000",
+      "snippet": "A BMW driver was injured in a Christmas Eve collision in front of the Walmart on County Road 466 in Lady Lake."
+    }
+  ]
+}
