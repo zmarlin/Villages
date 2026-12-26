@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T10:30:37.922Z",
+  "weather": {
+    "high": 58,
+    "low": 34,
+    "rainChance": 1,
+    "windMph": 10,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Bourbon Street Brass",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Groove Slayers",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "5.0.1.",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Gilly &#038; the Girl 12pm-3pm | Beauty &#038; The Beats 5pm-9pm",
+      "notes": "12:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "Eighteen87",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Hometown Market",
+      "location": "Brownwood Paddock Square",
+      "time": "9:00 AM - 1:00 PM",
+      "details": "Weekly outdoor market with local produce, baked goods, wellness items, and artisan vendors."
+    },
+    {
+      "title": "Shop & Dine Saturdays",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Shop local boutiques and enjoy seasonal dining specials across The Villages Town Squares."
+    }
+  ],
+  "news": [
+    {
+      "title": "Wife who sought new start in The Villages asks taxpayers to fund defense after allegedly killing husband",
+      "link": "https://www.villages-news.com/2026/12/25/wife-who-sought-new-start-in-the-villages-asks-taxpayers-to-fund-defense-after-allegedly-killing-husband/",
+      "pubDate": "Fri, 25 Dec 2026 23:59:05 +0000",
+      "snippet": "Instead of celebrating her first Christmas in Florida's Friendliest Hometown, a Villager accused of conspiring with her teenage lover to kill her husband spent "
+    },
+    {
+      "title": "Fiery Christmas morning sunrise illuminates a quiet Lake Sumter Landing",
+      "link": "https://www.villages-news.com/2026/12/25/fiery-christmas-morning-sunrise-illuminates-a-quiet-lake-sumter-landing/",
+      "pubDate": "Fri, 25 Dec 2026 23:37:53 +0000",
+      "snippet": "It does not get much more peaceful than a town square all to yourself on Christmas morning. As a ribbon of fiery orange and gold breaks beneath heavy clouds, th"
+    },
+    {
+      "title": "Amendment 3 has turned once-bustling annex into a ghost town",
+      "link": "https://www.villages-news.com/2026/12/25/amendment-3-has-turned-once-bustling-annex-into-a-ghost-town/",
+      "pubDate": "Fri, 25 Dec 2026 23:30:40 +0000",
+      "snippet": "The once-bustling Sumter County Annex at County Road 466 and Morse Boulevard is rapidly turning into a ghost town as the county braces for the financial fallout"
+    },
+    {
+      "title": "Home in The Villages in legal limbo after owner’s death",
+      "link": "https://www.villages-news.com/2026/12/25/home-in-the-villages-in-legal-limbo-after-owners-death/",
+      "pubDate": "Fri, 25 Dec 2026 23:00:49 +0000",
+      "snippet": "A home in the Village of DeLuna has landed in legal limbo following the death of its owner."
+    },
+    {
+      "title": "Start off new year by brushing up on rules for golf carts in The Villages",
+      "link": "https://www.villages-news.com/2026/12/25/start-off-new-year-by-brushing-up-on-rules-for-golf-carts-in-the-villages/",
+      "pubDate": "Fri, 25 Dec 2026 22:30:33 +0000",
+      "snippet": "Villagers looking to stay up to date on the rules of the road — and the multi-modal paths — will have an opportunity to do so early in the new year."
+    },
+    {
+      "title": "DUI suspect rear ends tow truck near care facility in The Villages",
+      "link": "https://www.villages-news.com/2026/12/25/dui-suspect-rear-ends-tow-truck-near-care-facility-in-the-villages/",
+      "pubDate": "Fri, 25 Dec 2026 22:00:47 +0000",
+      "snippet": "A 64-year-old Summerfield man is facing a DUI charge after allegedly rear-ending a tow truck near a care center in The Villages."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "The evidence is clear when it comes to Trump and Epstein",
+      "link": "https://www.villages-news.com/2026/12/25/the-evidence-is-clear-when-it-comes-to-trump-and-epstein/",
+      "pubDate": "Fri, 25 Dec 2026 20:00:45 +0000",
+      "snippet": "Ed McGinty is back with another scathing critique of President Trump."
+    },
+    {
+      "title": "Let’s use that $2 million to improve safety on the bridge",
+      "link": "https://www.villages-news.com/2026/12/25/lets-use-that-2-million-to-improve-safety-on-the-bridge/",
+      "pubDate": "Fri, 25 Dec 2026 18:00:35 +0000",
+      "snippet": "A Village of Sanibel resident hopes that a $2 million grant will include an important safety improvement on the Morse Boulevard Bridge."
+    },
+    {
+      "title": "I hope Ron DeSantis runs for president",
+      "link": "https://www.villages-news.com/2026/12/25/i-hope-ron-desantis-runs-for-president/",
+      "pubDate": "Fri, 25 Dec 2026 16:00:20 +0000",
+      "snippet": "A Summerfield resident hopes Gov. Ron DeSantis will run for president in 2028."
+    },
+    {
+      "title": "Use part of that $2 million grant to make a much-needed improvement to the bridge",
+      "link": "https://www.villages-news.com/2026/12/25/use-part-of-that-2-million-grant-to-make-a-much-needed-improvement-to-the-bridge/",
+      "pubDate": "Fri, 25 Dec 2026 14:00:40 +0000",
+      "snippet": "A Villager hopes that the $2 million grant awarded for improvements on the Morse Boulevard Bridge will include widening the golf cart lanes."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Bonnie Lee Kyle-Blamphin",
+      "link": "https://www.villages-news.com/2026/12/25/bonnie-lee-kyle-blamphin/",
+      "pubDate": "Fri, 25 Dec 2026 17:15:40 +0000",
+      "snippet": "Bonnie Kyle-Blamphin's favorite things were spending time with Deb, tending to her plants, talking with and about her kids and grandkids, and sitting with her j"
+    },
+    {
+      "title": "Alice Whear Terrill",
+      "link": "https://www.villages-news.com/2026/12/25/alice-whear-terrill/",
+      "pubDate": "Fri, 25 Dec 2026 16:15:53 +0000",
+      "snippet": "Alice Terrill loved going out to dinner, cruising, spending time with friends, and, of course, sharing life with their beloved dogs. She embraced every opportun"
+    },
+    {
+      "title": "John Joseph Herega",
+      "link": "https://www.villages-news.com/2026/12/25/john-joseph-herega/",
+      "pubDate": "Fri, 25 Dec 2026 15:15:19 +0000",
+      "snippet": "John Herega cultivated a large extended family of friends and became an active member of the Villages woodworking club, serving as a teacher, club officer, and "
+    },
+    {
+      "title": "Richard Charles Serra",
+      "link": "https://www.villages-news.com/2026/12/25/richard-charles-serra/",
+      "pubDate": "Fri, 25 Dec 2026 14:15:35 +0000",
+      "snippet": "Richard Serra and his wife, Sharon, enjoyed hosting family and friends, golfing, and traveling. He worked for Ford Motor Company, where he enjoyed a successful "
+    },
+    {
+      "title": "Robert Allen Yoder",
+      "link": "https://www.villages-news.com/2026/12/25/robert-allen-yoder/",
+      "pubDate": "Fri, 25 Dec 2026 13:15:39 +0000",
+      "snippet": "Robert Yoder was an adventurer at heart, Robert enjoyed waterskiing and had an enduring passion for antique Oldsmobiles. His collection and restoration of these"
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-26",
+      "snippet": "Official recreation center closures, pool maintenance, and District updates."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-26",
+      "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
+    }
+  ]
+}
