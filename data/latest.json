@@ -1,155 +1,143 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T10:30:37.922Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T10:30:46.031Z",
   "weather": {
-    "high": 58,
-    "low": 34,
-    "rainChance": 1,
-    "windMph": 10,
-    "condition": "Overcast"
+    "high": 68,
+    "low": 51,
+    "rainChance": 39,
+    "windMph": 15,
+    "condition": "Moderate rain"
   },
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Bourbon Street Brass",
+      "act": "SSnakeyez",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "Groove Slayers",
+      "act": "Dance Express",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "5.0.1.",
+      "act": "Alex Hayes Band",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Gilly &#038; the Girl 12pm-3pm | Beauty &#038; The Beats 5pm-9pm",
-      "notes": "12:00 PM - 9:00 PM"
+      "act": "Anita Drink Band",
+      "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Eastport",
-      "act": "Eighteen87",
+      "act": "September Dogs",
       "notes": "5:00 PM - 9:00 PM"
     }
   ],
   "squareEvents": [
     {
-      "title": "Hometown Market",
-      "location": "Brownwood Paddock Square",
-      "time": "9:00 AM - 1:00 PM",
-      "details": "Weekly outdoor market with local produce, baked goods, wellness items, and artisan vendors."
-    },
-    {
-      "title": "Shop & Dine Saturdays",
+      "title": "No Scheduled Daytime Square Markets Today",
       "location": "Town Squares",
       "time": "All Day",
-      "details": "Shop local boutiques and enjoy seasonal dining specials across The Villages Town Squares."
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
     }
   ],
   "news": [
     {
-      "title": "Wife who sought new start in The Villages asks taxpayers to fund defense after allegedly killing husband",
-      "link": "https://www.villages-news.com/2026/12/25/wife-who-sought-new-start-in-the-villages-asks-taxpayers-to-fund-defense-after-allegedly-killing-husband/",
-      "pubDate": "Fri, 25 Dec 2026 23:59:05 +0000",
-      "snippet": "Instead of celebrating her first Christmas in Florida's Friendliest Hometown, a Villager accused of conspiring with her teenage lover to kill her husband spent "
+      "title": "Villagers need to prepare for changes coming to Social Security in 2027",
+      "link": "https://www.villages-news.com/2026/12/26/villagers-need-to-plan-for-changes-coming-to-social-security-in-2027/",
+      "pubDate": "Sat, 26 Dec 2026 23:59:19 +0000",
+      "snippet": "Villagers need to plan for changes coming to Social Security in 2027. We've got details."
     },
     {
-      "title": "Fiery Christmas morning sunrise illuminates a quiet Lake Sumter Landing",
-      "link": "https://www.villages-news.com/2026/12/25/fiery-christmas-morning-sunrise-illuminates-a-quiet-lake-sumter-landing/",
-      "pubDate": "Fri, 25 Dec 2026 23:37:53 +0000",
-      "snippet": "It does not get much more peaceful than a town square all to yourself on Christmas morning. As a ribbon of fiery orange and gold breaks beneath heavy clouds, th"
+      "title": "Fleet Feet opens new Villages location in Eastport",
+      "link": "https://www.villages-news.com/2026/12/26/fleet-feet-opens-new-villages-location-in-eastport/",
+      "pubDate": "Sat, 26 Dec 2026 23:30:37 +0000",
+      "snippet": "A new running and athletic specialty store just opened its doors at Eastport, adding to the growing lineup of retail and dining options in The Villages' newest "
     },
     {
-      "title": "Amendment 3 has turned once-bustling annex into a ghost town",
-      "link": "https://www.villages-news.com/2026/12/25/amendment-3-has-turned-once-bustling-annex-into-a-ghost-town/",
-      "pubDate": "Fri, 25 Dec 2026 23:30:40 +0000",
-      "snippet": "The once-bustling Sumter County Annex at County Road 466 and Morse Boulevard is rapidly turning into a ghost town as the county braces for the financial fallout"
+      "title": "Bald eagle touches down for nest duty in The Villages",
+      "link": "https://www.villages-news.com/2026/12/26/bald-eagle-touches-down-for-nest-duty-in-the-villages/",
+      "pubDate": "Sat, 26 Dec 2026 23:16:13 +0000",
+      "snippet": "Round-the-clock watch: an adult bald eagle lands at its nest in The Villages. The dedicated pair never leaves the nest unattended, regularly swapping shifts to "
     },
     {
-      "title": "Home in The Villages in legal limbo after owner’s death",
-      "link": "https://www.villages-news.com/2026/12/25/home-in-the-villages-in-legal-limbo-after-owners-death/",
-      "pubDate": "Fri, 25 Dec 2026 23:00:49 +0000",
-      "snippet": "A home in the Village of DeLuna has landed in legal limbo following the death of its owner."
+      "title": "The Villages Daily Sun suing advertiser who didn’t pay $10,000 bill",
+      "link": "https://www.villages-news.com/2026/12/26/the-villages-daily-sun-suing-advertiser-who-didnt-pay-10000-bill/",
+      "pubDate": "Sat, 26 Dec 2026 23:15:26 +0000",
+      "snippet": "The Villages Media Group, publisher of The Villages Daily Sun, is suing a business over more than $10,000 in unpaid advertising bills."
     },
     {
-      "title": "Start off new year by brushing up on rules for golf carts in The Villages",
-      "link": "https://www.villages-news.com/2026/12/25/start-off-new-year-by-brushing-up-on-rules-for-golf-carts-in-the-villages/",
-      "pubDate": "Fri, 25 Dec 2026 22:30:33 +0000",
-      "snippet": "Villagers looking to stay up to date on the rules of the road — and the multi-modal paths — will have an opportunity to do so early in the new year."
+      "title": "88-year-old Villager won’t be prosecuted in alleged attack on wife with dementia",
+      "link": "https://www.villages-news.com/2026/12/26/88-year-old-villager-wont-be-prosecuted-in-alleged-attack-on-wife-with-dementia/",
+      "pubDate": "Sat, 26 Dec 2026 23:00:36 +0000",
+      "snippet": "The prosecutor’s office has dropped a felony battery charge against an 88-year-old Villager who was accused of slapping his wife during an argument over car key"
     },
     {
-      "title": "DUI suspect rear ends tow truck near care facility in The Villages",
-      "link": "https://www.villages-news.com/2026/12/25/dui-suspect-rear-ends-tow-truck-near-care-facility-in-the-villages/",
-      "pubDate": "Fri, 25 Dec 2026 22:00:47 +0000",
-      "snippet": "A 64-year-old Summerfield man is facing a DUI charge after allegedly rear-ending a tow truck near a care center in The Villages."
+      "title": "VIP hair appointment at salon in The Villages",
+      "link": "https://www.villages-news.com/2026/12/26/vip-hair-appointment-at-salon-in-the-villages/",
+      "pubDate": "Sat, 26 Dec 2026 22:00:26 +0000",
+      "snippet": "Someone clearly had a very important hair appointment that couldn't wait for a regular parking spot. Share your Bad Parking photos at news@villages-news.com."
     }
   ],
   "lettersAndOpinions": [
     {
-      "title": "The evidence is clear when it comes to Trump and Epstein",
-      "link": "https://www.villages-news.com/2026/12/25/the-evidence-is-clear-when-it-comes-to-trump-and-epstein/",
-      "pubDate": "Fri, 25 Dec 2026 20:00:45 +0000",
-      "snippet": "Ed McGinty is back with another scathing critique of President Trump."
+      "title": "Residents need to stay off the golf courses while they are closed",
+      "link": "https://www.villages-news.com/2026/12/26/residents-need-to-stay-off-the-golf-courses-while-they-are-closed/",
+      "pubDate": "Sat, 26 Dec 2026 20:00:02 +0000",
+      "snippet": "We have been hearing troubling reports of golfers sneaking onto closed courses to take a few swings or work on their putting."
     },
     {
-      "title": "Let’s use that $2 million to improve safety on the bridge",
-      "link": "https://www.villages-news.com/2026/12/25/lets-use-that-2-million-to-improve-safety-on-the-bridge/",
-      "pubDate": "Fri, 25 Dec 2026 18:00:35 +0000",
-      "snippet": "A Village of Sanibel resident hopes that a $2 million grant will include an important safety improvement on the Morse Boulevard Bridge."
+      "title": "Don’t believe all the bad things you read about The Villages",
+      "link": "https://www.villages-news.com/2026/12/26/dont-believe-all-the-bad-things-you-read-about-the-villages/",
+      "pubDate": "Sat, 26 Dec 2026 18:00:16 +0000",
+      "snippet": "A snowbird reflects on what she found to be true during her stay in The Villages."
     },
     {
-      "title": "I hope Ron DeSantis runs for president",
-      "link": "https://www.villages-news.com/2026/12/25/i-hope-ron-desantis-runs-for-president/",
-      "pubDate": "Fri, 25 Dec 2026 16:00:20 +0000",
-      "snippet": "A Summerfield resident hopes Gov. Ron DeSantis will run for president in 2028."
+      "title": "It’s time to set the record straight about ‘Christmas’",
+      "link": "https://www.villages-news.com/2026/12/26/its-time-to-set-the-record-straight-about-christmas/",
+      "pubDate": "Sat, 26 Dec 2026 16:00:47 +0000",
+      "snippet": "A reader who is Jewish wants to set the record straight about “Christmas.”"
     },
     {
-      "title": "Use part of that $2 million grant to make a much-needed improvement to the bridge",
-      "link": "https://www.villages-news.com/2026/12/25/use-part-of-that-2-million-grant-to-make-a-much-needed-improvement-to-the-bridge/",
-      "pubDate": "Fri, 25 Dec 2026 14:00:40 +0000",
-      "snippet": "A Villager hopes that the $2 million grant awarded for improvements on the Morse Boulevard Bridge will include widening the golf cart lanes."
+      "title": "Cutting funding for homeless and abandoned pets is inhumane",
+      "link": "https://www.villages-news.com/2026/12/26/cutting-funding-for-homeless-and-abandoned-pets-is-inhumane/",
+      "pubDate": "Sat, 26 Dec 2026 14:00:06 +0000",
+      "snippet": "A Villager believes that a plan to cut funding for homeless and abandoned pets is inhumane."
     }
   ],
   "obituaries": [
     {
-      "title": "Bonnie Lee Kyle-Blamphin",
-      "link": "https://www.villages-news.com/2026/12/25/bonnie-lee-kyle-blamphin/",
-      "pubDate": "Fri, 25 Dec 2026 17:15:40 +0000",
-      "snippet": "Bonnie Kyle-Blamphin's favorite things were spending time with Deb, tending to her plants, talking with and about her kids and grandkids, and sitting with her j"
+      "title": "Robert Glenn Royster",
+      "link": "https://www.villages-news.com/2026/12/26/robert-glenn-royster/",
+      "pubDate": "Sat, 26 Dec 2026 16:15:51 +0000",
+      "snippet": "Robert Royster enjoyed golfing and playing games with his friends and family. Above all, he loved Jesus, and he was a faithful member of the Reynoldsburg Church"
     },
     {
-      "title": "Alice Whear Terrill",
-      "link": "https://www.villages-news.com/2026/12/25/alice-whear-terrill/",
-      "pubDate": "Fri, 25 Dec 2026 16:15:53 +0000",
-      "snippet": "Alice Terrill loved going out to dinner, cruising, spending time with friends, and, of course, sharing life with their beloved dogs. She embraced every opportun"
+      "title": "Margaret A. Kozma",
+      "link": "https://www.villages-news.com/2026/12/26/margaret-a-kozma/",
+      "pubDate": "Sat, 26 Dec 2026 15:15:19 +0000",
+      "snippet": "Margaret Kozma enjoyed knitting, sewing American Girl doll clothes, making Raggedy Ann & Andy dolls, and selling her beautiful work at many local craft shows. S"
     },
     {
-      "title": "John Joseph Herega",
-      "link": "https://www.villages-news.com/2026/12/25/john-joseph-herega/",
-      "pubDate": "Fri, 25 Dec 2026 15:15:19 +0000",
-      "snippet": "John Herega cultivated a large extended family of friends and became an active member of the Villages woodworking club, serving as a teacher, club officer, and "
+      "title": "Doris Christine Evitts",
+      "link": "https://www.villages-news.com/2026/12/26/doris-christine-evitts/",
+      "pubDate": "Sat, 26 Dec 2026 14:15:05 +0000",
+      "snippet": "Doris Evitts enjoyed crafting, especially making Barbie doll clothes, afghans, beanies, and loved shopping for craft supplies. She also enjoyed cooking and spen"
     },
     {
-      "title": "Richard Charles Serra",
-      "link": "https://www.villages-news.com/2026/12/25/richard-charles-serra/",
-      "pubDate": "Fri, 25 Dec 2026 14:15:35 +0000",
-      "snippet": "Richard Serra and his wife, Sharon, enjoyed hosting family and friends, golfing, and traveling. He worked for Ford Motor Company, where he enjoyed a successful "
-    },
-    {
-      "title": "Robert Allen Yoder",
-      "link": "https://www.villages-news.com/2026/12/25/robert-allen-yoder/",
-      "pubDate": "Fri, 25 Dec 2026 13:15:39 +0000",
-      "snippet": "Robert Yoder was an adventurer at heart, Robert enjoyed waterskiing and had an enduring passion for antique Oldsmobiles. His collection and restoration of these"
+      "title": "Gregory Joseph Hurst",
+      "link": "https://www.villages-news.com/2026/12/26/gregory-joseph-hurst/",
+      "pubDate": "Sat, 26 Dec 2026 13:15:52 +0000",
+      "snippet": "Gregory Hurst treasured the bonds he shared with those closest to him. His loyalty, kindness, and steady nature made him a source of support and encouragement t"
     }
   ],
   "golfAndRec": [
     {
       "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
       "link": "https://districtgov.org",
-      "pubDate": "2026-12-26",
+      "pubDate": "2026-12-27",
       "snippet": "Official recreation center closures, pool maintenance, and District updates."
     }
   ],
@@ -157,7 +145,7 @@
     {
       "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
       "link": "https://districtgov.org",
-      "pubDate": "2026-12-26",
+      "pubDate": "2026-12-27",
       "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
     }
   ]
