@@ -113,6 +113,17 @@
     .item:last-child { border-bottom: none; padding-bottom: 0; }
     .item-title { font-weight: 700; }
     .item-meta { font-size: 0.92rem; color: var(--muted); }
+    .date-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: #eef2f0;
+      padding: 1px 7px;
+      border-radius: 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
     .note-group { padding: 10px 0; border-bottom: 1px solid #eef2f0; }
     .note-group:last-child { border-bottom: none; padding-bottom: 0; }
     .note-label {
@@ -178,18 +189,40 @@
       return new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
     }
 
+    function formatSnippet(snippet) {
+      if (!snippet) return "";
+      const clean = snippet.trim();
+      return clean.length >= 175 && !clean.endsWith(".") ? `${clean}...` : clean;
+    }
+
+    function isPlaceholderEntry(entry) {
+      if (!entry || !entry.title) return false;
+      return /^no (?:major road or gate|active golf or recreation) closures reported/i.test(entry.title.trim());
+    }
+
     function renderNoteEntries(entries, legacyString, fallbackText) {
       if (Array.isArray(entries) && entries.length > 0) {
-        return entries.map(entry => `
-          <div class="note-subitem">
-            <div class="item-title">
-              ${entry.link
-                ? `<a href="${entry.link}" target="_blank" rel="noopener">${entry.title}</a>`
-                : entry.title}
+        if (entries.length === 1 && isPlaceholderEntry(entries[0])) {
+          return `<div class="item-meta">${fallbackText}</div>`;
+        }
+
+        return entries.map(entry => {
+          const dateBadge = entry.pubDate && !/^\d{4}-\d{2}-\d{2}$/.test(entry.pubDate)
+            ? `<span class="date-tag">${entry.pubDate}</span>`
+            : "";
+          const snippetHtml = formatSnippet(entry.snippet);
+
+          return `
+            <div class="note-subitem">
+              <div class="item-title">
+                ${entry.link
+                  ? `<a href="${entry.link}" target="_blank" rel="noopener">${entry.title}</a>`
+                  : entry.title}${dateBadge}
+              </div>
+              ${snippetHtml ? `<div class="item-meta">${snippetHtml}</div>` : ""}
             </div>
-            ${entry.snippet ? `<div class="item-meta">${entry.snippet}</div>` : ""}
-          </div>
-        `).join("");
+          `;
+        }).join("");
       }
 
       if (typeof legacyString === "string" && legacyString.trim()) {
@@ -203,12 +236,15 @@
       if (!Array.isArray(list) || list.length === 0) {
         return `<p>${emptyText}</p>`;
       }
-      return list.map(n => `
-        <div class="item">
-          <div class="item-title"><a href="${n.link}" target="_blank" rel="noopener">${n.title}</a></div>
-          ${n.snippet ? `<div class="item-meta">${n.snippet}...</div>` : ""}
-        </div>
-      `).join("");
+      return list.map(n => {
+        const snippetHtml = formatSnippet(n.snippet);
+        return `
+          <div class="item">
+            <div class="item-title"><a href="${n.link}" target="_blank" rel="noopener">${n.title}</a></div>
+            ${snippetHtml ? `<div class="item-meta">${snippetHtml}</div>` : ""}
+          </div>
+        `;
+      }).join("");
     }
 
     async function loadRundown(dateStr = null) {
@@ -256,13 +292,13 @@
       const golfHtml = renderNoteEntries(
         d.golfAndRec,
         legacyNotes.golfAndRec,
-        "Normal operations."
+        "None reported today."
       );
 
       const trafficHtml = renderNoteEntries(
         d.trafficAndGates,
         legacyNotes.trafficAndGates,
-        "No major advisories."
+        "None reported today."
       );
 
       app.innerHTML = `
