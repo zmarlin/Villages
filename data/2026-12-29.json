@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T10:30:37.061Z",
+  "weather": {
+    "high": 57,
+    "low": 37,
+    "rainChance": 0,
+    "windMph": 11,
+    "condition": "Foggy"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Jeff Whitfield Trio",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Justin Heet Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Studio 77",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Trivia Tuesday",
+      "notes": "12:00 PM - 2:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "Bobby Blackmon &#038; The B3 Band",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Trivia Tuesday",
+      "location": "Sawgrass Grove",
+      "time": "12:00 PM - 2:00 PM",
+      "details": "Free daytime trivia session at Sawgrass Grove (no ticket required)."
+    }
+  ],
+  "news": [
+    {
+      "title": "Florida Republicans rally behind Trump’s military strikes in Cuba",
+      "link": "https://www.villages-news.com/2026/12/28/florida-republicans-rally-behind-trumps-military-strikes-in-cuba/",
+      "pubDate": "Mon, 28 Dec 2026 23:59:45 +0000",
+      "snippet": "Prominent Florida Republicans have voiced strong support for President Trump’s early-morning military strikes in Cuba."
+    },
+    {
+      "title": "82-year-old arrested after Christmas brawl at home in The Villages",
+      "link": "https://www.villages-news.com/2026/12/28/82-year-old-arrested-after-christmas-brawl-in-the-villages/",
+      "pubDate": "Mon, 28 Dec 2026 23:45:08 +0000",
+      "snippet": "An 82-year-old Villager was arrested on Christmas night after a violent altercation that left his living room in disarray and another man with a bloody mouth an"
+    },
+    {
+      "title": "Intoxicated woman arrested after rowdy incident at bar in Middleton",
+      "link": "https://www.villages-news.com/2026/12/28/woman-arrested-after-rowdy-incident-at-bar-in-middleton/",
+      "pubDate": "Mon, 28 Dec 2026 23:30:56 +0000",
+      "snippet": "A 21-year-old Middleton woman was arrested after a late-night disturbance at Zunzibar that ended with her daring Wildwood police officers to take her to jail."
+    },
+    {
+      "title": "Golden sunrise lights up the boardwalk at Sharon Rose Wiechens Preserve",
+      "link": "https://www.villages-news.com/2026/12/28/golden-sunrise-lights-up-the-boardwalk-at-sharon-rose-wiechens-preserve/",
+      "pubDate": "Mon, 28 Dec 2026 23:22:24 +0000",
+      "snippet": "There are worse ways to greet the morning than watching the sun climb over the wetlands. A bright band of gold and orange breaks through scattered clouds above "
+    },
+    {
+      "title": "Unlicensed driver from Mexico arrested on Christmas Eve in The Villages",
+      "link": "https://www.villages-news.com/2026/12/28/unlicensed-driver-from-mexico-arrested-on-christmas-eve-in-the-villages/",
+      "pubDate": "Mon, 28 Dec 2026 23:00:31 +0000",
+      "snippet": "An unlicensed driver from Mexico was arrested on Christmas Eve after being pulled over in the Village of Waters Edge."
+    },
+    {
+      "title": "Villager arrested after caught behind wheel near Southern Trace Plaza",
+      "link": "https://www.villages-news.com/2026/12/28/villager-arrested-after-caught-behind-wheel-near-southern-trace-plaza/",
+      "pubDate": "Mon, 28 Dec 2026 22:30:38 +0000",
+      "snippet": "A Villager was arrested on a felony charge after she was caught driving with a suspended license near Southern Trace Plaza."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Take important steps to protect your identity",
+      "link": "https://www.villages-news.com/2026/12/28/take-important-steps-to-protect-your-identity/",
+      "pubDate": "Mon, 28 Dec 2026 20:00:32 +0000",
+      "snippet": "Identity theft is one of those headaches nobody thinks will happen to them — until it does."
+    },
+    {
+      "title": "Golfers out on closed course had a message for us",
+      "link": "https://www.villages-news.com/2026/12/28/golfers-out-on-closed-course-had-a-message-for-us/",
+      "pubDate": "Mon, 28 Dec 2026 18:00:44 +0000",
+      "snippet": "A snowbird spotted some golfers out on a course that was clearly closed."
+    },
+    {
+      "title": "Setting the record straight about Jesus and Palestine",
+      "link": "https://www.villages-news.com/2026/12/28/setting-the-record-straight-about-jesus-and-palestine/",
+      "pubDate": "Mon, 28 Dec 2026 16:00:02 +0000",
+      "snippet": "A Villager responds to a recent Letter to the Editor and aims to set the record straight about Jesus and Palestine."
+    },
+    {
+      "title": "Cuba posed no threat to us",
+      "link": "https://www.villages-news.com/2026/12/28/cuba-posed-no-threat-to-us/",
+      "pubDate": "Mon, 28 Dec 2026 14:00:40 +0000",
+      "snippet": "A Villager is aghast that President Trump decided to attack Cuba, a nation that posed no threat to the United States."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Joseph Gradowski",
+      "link": "https://www.villages-news.com/2026/12/28/joseph-gradowski/",
+      "pubDate": "Mon, 28 Dec 2026 17:15:27 +0000",
+      "snippet": "Joseph Gradowski had a deep passion for animals and generously donated to numerous animal charities throughout his life to help creatures in need. Joseph was a "
+    },
+    {
+      "title": "Robert F. Burgfechtel",
+      "link": "https://www.villages-news.com/2026/12/28/robert-f-burgfechtel/",
+      "pubDate": "Mon, 28 Dec 2026 16:15:27 +0000",
+      "snippet": "Robert Burgfechtel left four simple descriptions of how he wished to be remembered as a loving Husband, devoted father, a caring physician, an outdoor sportsman"
+    },
+    {
+      "title": "Donald Lane",
+      "link": "https://www.villages-news.com/2026/12/28/donald-lane/",
+      "pubDate": "Mon, 28 Dec 2026 15:15:44 +0000",
+      "snippet": "Donald Lane will be remembered for his dedication to his loved ones, his service to his country, and the warmth he brought to everyone around him."
+    },
+    {
+      "title": "Alva Marie Alexander",
+      "link": "https://www.villages-news.com/2026/12/28/alva-marie-alexander/",
+      "pubDate": "Mon, 28 Dec 2026 14:15:14 +0000",
+      "snippet": "Alva Alexander enjoyed card and dice games, as well as mahjong. She especially loved crocheting and making hats for Operation Shoebox. She also enjoyed working "
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-29",
+      "snippet": "Official recreation center closures, pool maintenance, and District updates."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-29",
+      "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
+    }
+  ]
+}
