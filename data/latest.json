@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T11:56:29.079Z",
+  "generatedAt": "2026-12-29T12:01:49.703Z",
   "weather": {
     "high": 58,
     "low": 37,
@@ -135,48 +135,48 @@
   ],
   "golfAndRec": [
     {
-      "title": "“Phishing” Email Warning",
-      "link": "https://www.districtgov.org/whats-happening/",
-      "pubDate": "2026-12-29",
-      "snippet": "⚠️ Phishing Alert: Be cautious of suspicious emails o"
-    },
-    {
-      "title": "Keeping you informed. connected. up to date.",
-      "link": "https://www.districtgov.org/whats-happening/",
-      "pubDate": "2026-12-29",
-      "snippet": "<div class=\"elementor-element elementor-element-9a05753 elementor-widget elementor-widge"
-    },
-    {
       "title": "Sugar Cane Neighborhood Recreation Area Air Gun Range, Outdoor Facilities, and Adult Pool",
       "link": "https://www.districtgov.org/whats-happening/",
-      "pubDate": "2026-12-29",
-      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+      "pubDate": "12/28/26",
+      "snippet": "Official DistrictGov notice."
     },
     {
       "title": "Spanish Moss Recreation Sports Pool",
       "link": "https://www.districtgov.org/whats-happening/",
-      "pubDate": "2026-12-29",
-      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+      "pubDate": "12/28/26",
+      "snippet": "Official DistrictGov notice."
     },
     {
       "title": "Mission Hills Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
       "link": "https://www.districtgov.org/whats-happening/",
-      "pubDate": "2026-12-29",
-      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+      "pubDate": "12/28/26",
+      "snippet": "Official DistrictGov notice."
     },
     {
       "title": "Cason Hammock Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
       "link": "https://www.districtgov.org/whats-happening/",
-      "pubDate": "2026-12-29",
-      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+      "pubDate": "12/28/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Big Cypress Recreation Indoor Facilities, Outdoor Facilities and Family Pool",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "12/28/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Southside Recreation Indoor Facilities, Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "12/28/26",
+      "snippet": "Official DistrictGov notice."
     }
   ],
   "trafficAndGates": [
     {
-      "title": "No major road or gate closures reported — view DistrictGov What's Happening",
+      "title": "No major road or gate closures reported today",
       "link": "https://www.districtgov.org/whats-happening/",
       "pubDate": "2026-12-29",
-      "snippet": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
+      "snippet": ""
     }
   ]
 }
