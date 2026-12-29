@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:30:37.061Z",
+  "generatedAt": "2026-12-29T11:56:29.079Z",
   "weather": {
-    "high": 57,
+    "high": 58,
     "low": 37,
     "rainChance": 0,
-    "windMph": 11,
+    "windMph": 12,
     "condition": "Foggy"
   },
   "nightlyEntertainment": [
@@ -54,7 +54,7 @@
       "title": "82-year-old arrested after Christmas brawl at home in The Villages",
       "link": "https://www.villages-news.com/2026/12/28/82-year-old-arrested-after-christmas-brawl-in-the-villages/",
       "pubDate": "Mon, 28 Dec 2026 23:45:08 +0000",
-      "snippet": "An 82-year-old Villager was arrested on Christmas night after a violent altercation that left his living room in disarray and another man with a bloody mouth an"
+      "snippet": "An 82-year-old Villager was arrested on Christmas night after a violent altercation that left his living room in disarray and another man with a bloody mouth and bruised eye."
     },
     {
       "title": "Intoxicated woman arrested after rowdy incident at bar in Middleton",
@@ -66,7 +66,7 @@
       "title": "Golden sunrise lights up the boardwalk at Sharon Rose Wiechens Preserve",
       "link": "https://www.villages-news.com/2026/12/28/golden-sunrise-lights-up-the-boardwalk-at-sharon-rose-wiechens-preserve/",
       "pubDate": "Mon, 28 Dec 2026 23:22:24 +0000",
-      "snippet": "There are worse ways to greet the morning than watching the sun climb over the wetlands. A bright band of gold and orange breaks through scattered clouds above "
+      "snippet": "There are worse ways to greet the morning than watching the sun climb over the wetlands. A bright band of gold and orange breaks through scattered clouds above the wooden boardwalk"
     },
     {
       "title": "Unlicensed driver from Mexico arrested on Christmas Eve in The Villages",
@@ -112,13 +112,13 @@
       "title": "Joseph Gradowski",
       "link": "https://www.villages-news.com/2026/12/28/joseph-gradowski/",
       "pubDate": "Mon, 28 Dec 2026 17:15:27 +0000",
-      "snippet": "Joseph Gradowski had a deep passion for animals and generously donated to numerous animal charities throughout his life to help creatures in need. Joseph was a "
+      "snippet": "Joseph Gradowski had a deep passion for animals and generously donated to numerous animal charities throughout his life to help creatures in need. Joseph was a man of simple joys, "
     },
     {
       "title": "Robert F. Burgfechtel",
       "link": "https://www.villages-news.com/2026/12/28/robert-f-burgfechtel/",
       "pubDate": "Mon, 28 Dec 2026 16:15:27 +0000",
-      "snippet": "Robert Burgfechtel left four simple descriptions of how he wished to be remembered as a loving Husband, devoted father, a caring physician, an outdoor sportsman"
+      "snippet": "Robert Burgfechtel left four simple descriptions of how he wished to be remembered as a loving Husband, devoted father, a caring physician, an outdoor sportsman and a decent golfer"
     },
     {
       "title": "Donald Lane",
@@ -130,23 +130,53 @@
       "title": "Alva Marie Alexander",
       "link": "https://www.villages-news.com/2026/12/28/alva-marie-alexander/",
       "pubDate": "Mon, 28 Dec 2026 14:15:14 +0000",
-      "snippet": "Alva Alexander enjoyed card and dice games, as well as mahjong. She especially loved crocheting and making hats for Operation Shoebox. She also enjoyed working "
+      "snippet": "Alva Alexander enjoyed card and dice games, as well as mahjong. She especially loved crocheting and making hats for Operation Shoebox. She also enjoyed working on teddy bears with "
     }
   ],
   "golfAndRec": [
     {
-      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
-      "link": "https://districtgov.org",
+      "title": "“Phishing” Email Warning",
+      "link": "https://www.districtgov.org/whats-happening/",
       "pubDate": "2026-12-29",
-      "snippet": "Official recreation center closures, pool maintenance, and District updates."
+      "snippet": "⚠️ Phishing Alert: Be cautious of suspicious emails o"
+    },
+    {
+      "title": "Keeping you informed. connected. up to date.",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2026-12-29",
+      "snippet": "<div class=\"elementor-element elementor-element-9a05753 elementor-widget elementor-widge"
+    },
+    {
+      "title": "Sugar Cane Neighborhood Recreation Area Air Gun Range, Outdoor Facilities, and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2026-12-29",
+      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+    },
+    {
+      "title": "Spanish Moss Recreation Sports Pool",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2026-12-29",
+      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+    },
+    {
+      "title": "Mission Hills Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2026-12-29",
+      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
+    },
+    {
+      "title": "Cason Hammock Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2026-12-29",
+      "snippet": "<span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-d"
     }
   ],
   "trafficAndGates": [
     {
-      "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
-      "link": "https://districtgov.org",
+      "title": "No major road or gate closures reported — view DistrictGov What's Happening",
+      "link": "https://www.districtgov.org/whats-happening/",
       "pubDate": "2026-12-29",
-      "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
+      "snippet": "Watch for peak golf cart traffic along Morse Blvd, Buena Vista Blvd & CR 466."
     }
   ]
 }
