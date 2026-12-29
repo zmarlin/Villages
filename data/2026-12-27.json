@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T10:30:46.031Z",
+  "weather": {
+    "high": 68,
+    "low": 51,
+    "rainChance": 39,
+    "windMph": 15,
+    "condition": "Moderate rain"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "SSnakeyez",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Dance Express",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Alex Hayes Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Anita Drink Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "September Dogs",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
+    }
+  ],
+  "news": [
+    {
+      "title": "Villagers need to prepare for changes coming to Social Security in 2027",
+      "link": "https://www.villages-news.com/2026/12/26/villagers-need-to-plan-for-changes-coming-to-social-security-in-2027/",
+      "pubDate": "Sat, 26 Dec 2026 23:59:19 +0000",
+      "snippet": "Villagers need to plan for changes coming to Social Security in 2027. We've got details."
+    },
+    {
+      "title": "Fleet Feet opens new Villages location in Eastport",
+      "link": "https://www.villages-news.com/2026/12/26/fleet-feet-opens-new-villages-location-in-eastport/",
+      "pubDate": "Sat, 26 Dec 2026 23:30:37 +0000",
+      "snippet": "A new running and athletic specialty store just opened its doors at Eastport, adding to the growing lineup of retail and dining options in The Villages' newest "
+    },
+    {
+      "title": "Bald eagle touches down for nest duty in The Villages",
+      "link": "https://www.villages-news.com/2026/12/26/bald-eagle-touches-down-for-nest-duty-in-the-villages/",
+      "pubDate": "Sat, 26 Dec 2026 23:16:13 +0000",
+      "snippet": "Round-the-clock watch: an adult bald eagle lands at its nest in The Villages. The dedicated pair never leaves the nest unattended, regularly swapping shifts to "
+    },
+    {
+      "title": "The Villages Daily Sun suing advertiser who didn’t pay $10,000 bill",
+      "link": "https://www.villages-news.com/2026/12/26/the-villages-daily-sun-suing-advertiser-who-didnt-pay-10000-bill/",
+      "pubDate": "Sat, 26 Dec 2026 23:15:26 +0000",
+      "snippet": "The Villages Media Group, publisher of The Villages Daily Sun, is suing a business over more than $10,000 in unpaid advertising bills."
+    },
+    {
+      "title": "88-year-old Villager won’t be prosecuted in alleged attack on wife with dementia",
+      "link": "https://www.villages-news.com/2026/12/26/88-year-old-villager-wont-be-prosecuted-in-alleged-attack-on-wife-with-dementia/",
+      "pubDate": "Sat, 26 Dec 2026 23:00:36 +0000",
+      "snippet": "The prosecutor’s office has dropped a felony battery charge against an 88-year-old Villager who was accused of slapping his wife during an argument over car key"
+    },
+    {
+      "title": "VIP hair appointment at salon in The Villages",
+      "link": "https://www.villages-news.com/2026/12/26/vip-hair-appointment-at-salon-in-the-villages/",
+      "pubDate": "Sat, 26 Dec 2026 22:00:26 +0000",
+      "snippet": "Someone clearly had a very important hair appointment that couldn't wait for a regular parking spot. Share your Bad Parking photos at news@villages-news.com."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Residents need to stay off the golf courses while they are closed",
+      "link": "https://www.villages-news.com/2026/12/26/residents-need-to-stay-off-the-golf-courses-while-they-are-closed/",
+      "pubDate": "Sat, 26 Dec 2026 20:00:02 +0000",
+      "snippet": "We have been hearing troubling reports of golfers sneaking onto closed courses to take a few swings or work on their putting."
+    },
+    {
+      "title": "Don’t believe all the bad things you read about The Villages",
+      "link": "https://www.villages-news.com/2026/12/26/dont-believe-all-the-bad-things-you-read-about-the-villages/",
+      "pubDate": "Sat, 26 Dec 2026 18:00:16 +0000",
+      "snippet": "A snowbird reflects on what she found to be true during her stay in The Villages."
+    },
+    {
+      "title": "It’s time to set the record straight about ‘Christmas’",
+      "link": "https://www.villages-news.com/2026/12/26/its-time-to-set-the-record-straight-about-christmas/",
+      "pubDate": "Sat, 26 Dec 2026 16:00:47 +0000",
+      "snippet": "A reader who is Jewish wants to set the record straight about “Christmas.”"
+    },
+    {
+      "title": "Cutting funding for homeless and abandoned pets is inhumane",
+      "link": "https://www.villages-news.com/2026/12/26/cutting-funding-for-homeless-and-abandoned-pets-is-inhumane/",
+      "pubDate": "Sat, 26 Dec 2026 14:00:06 +0000",
+      "snippet": "A Villager believes that a plan to cut funding for homeless and abandoned pets is inhumane."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Robert Glenn Royster",
+      "link": "https://www.villages-news.com/2026/12/26/robert-glenn-royster/",
+      "pubDate": "Sat, 26 Dec 2026 16:15:51 +0000",
+      "snippet": "Robert Royster enjoyed golfing and playing games with his friends and family. Above all, he loved Jesus, and he was a faithful member of the Reynoldsburg Church"
+    },
+    {
+      "title": "Margaret A. Kozma",
+      "link": "https://www.villages-news.com/2026/12/26/margaret-a-kozma/",
+      "pubDate": "Sat, 26 Dec 2026 15:15:19 +0000",
+      "snippet": "Margaret Kozma enjoyed knitting, sewing American Girl doll clothes, making Raggedy Ann & Andy dolls, and selling her beautiful work at many local craft shows. S"
+    },
+    {
+      "title": "Doris Christine Evitts",
+      "link": "https://www.villages-news.com/2026/12/26/doris-christine-evitts/",
+      "pubDate": "Sat, 26 Dec 2026 14:15:05 +0000",
+      "snippet": "Doris Evitts enjoyed crafting, especially making Barbie doll clothes, afghans, beanies, and loved shopping for craft supplies. She also enjoyed cooking and spen"
+    },
+    {
+      "title": "Gregory Joseph Hurst",
+      "link": "https://www.villages-news.com/2026/12/26/gregory-joseph-hurst/",
+      "pubDate": "Sat, 26 Dec 2026 13:15:52 +0000",
+      "snippet": "Gregory Hurst treasured the bonds he shared with those closest to him. His loyalty, kindness, and steady nature made him a source of support and encouragement t"
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-27",
+      "snippet": "Official recreation center closures, pool maintenance, and District updates."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-27",
+      "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T10:30:36.977Z",
+  "weather": {
+    "high": 53,
+    "low": 48,
+    "rainChance": 0,
+    "windMph": 9,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Big Chief",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Ember Road",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Bar Fly",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Boozy Bingo",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "Steven Cardwell &#038; The Neon Drifters",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Club Car Show",
+      "location": "Lake Sumter Landing / Brownwood Paddock Square",
+      "time": "5:00 PM - 8:00 PM",
+      "details": "Local car club showcase alongside nightly square entertainment (check TheVillagesEntertainment.com for active clubs)."
+    }
+  ],
+  "news": [
+    {
+      "title": "Florida softshell turtle takes the scenic route to nowhere in The Village of Fenney",
+      "link": "https://www.villages-news.com/2026/12/27/florida-softshell-turtle-takes-the-scenic-route-to-nowhere-in-the-village-of-fenney/",
+      "pubDate": "Mon, 28 Dec 2026 01:15:23 +0000",
+      "snippet": "In The Village of Fenney, this Florida softshell turtle was in a hurry to get somewhere fast, but somehow always seemed to end up right back where he started. T"
+    },
+    {
+      "title": "95-year-old Villager on track for release from prison in 2027",
+      "link": "https://www.villages-news.com/2026/12/27/95-year-old-villager-on-track-for-release-from-prison-in-2027/",
+      "pubDate": "Sun, 27 Dec 2026 23:59:21 +0000",
+      "snippet": "A 95-year-old Villager serving a five-year prison sentence for a hit-and-run crash that seriously injured two bicyclists is on track to be released this spring."
+    },
+    {
+      "title": "Golfers can finally start teeing off again this week in The Villages",
+      "link": "https://www.villages-news.com/2026/12/27/golfers-can-start-finally-teeing-off-again-this-week-in-the-villages/",
+      "pubDate": "Sun, 27 Dec 2026 23:30:46 +0000",
+      "snippet": "Golfers can finally start teeing off again in The Villages after an epic rain shut down courses earlier this month."
+    },
+    {
+      "title": "Villager plans to call expert witnesses in DUI manslaughter case",
+      "link": "https://www.villages-news.com/2026/12/27/villager-plans-to-call-expert-witnesses-in-dui-manslaughter-case/",
+      "pubDate": "Sun, 27 Dec 2026 23:00:59 +0000",
+      "snippet": "A Villager facing a DUI manslaughter charge in a fatal golf cart accident plans to call a forensic engineer and two toxicology experts to testify in his defense"
+    },
+    {
+      "title": "CDD 13 residents can learn rules about deed compliance",
+      "link": "https://www.villages-news.com/2026/12/27/cdd-13-residents-can-learn-rules-about-deed-compliance/",
+      "pubDate": "Sun, 27 Dec 2026 22:00:50 +0000",
+      "snippet": "Residents of Community Development District 13 will have four opportunities in the coming weeks to learn more about proposed deed compliance and architectural r"
+    },
+    {
+      "title": "New Year’s holiday will impact trash collection in The Villages",
+      "link": "https://www.villages-news.com/2026/12/27/new-years-holiday-will-impact-trash-collection-in-the-villages-2/",
+      "pubDate": "Sun, 27 Dec 2026 21:00:57 +0000",
+      "snippet": "The New Year’s holiday will impact trash collection in The Villages. Make a note."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Ron DeSantis could get our country back on track",
+      "link": "https://www.villages-news.com/2026/12/27/ron-desantis-could-get-our-country-back-on-track/",
+      "pubDate": "Sun, 27 Dec 2026 22:30:29 +0000",
+      "snippet": "Another reader is encouraging Gov. Ron DeSantis to enter the 2028 presidential race."
+    },
+    {
+      "title": "Don’t let a New Year’s celebration end in a DUI arrest ",
+      "link": "https://www.villages-news.com/2026/12/27/dont-let-a-new-years-celebration-end-in-a-dui-arrest/",
+      "pubDate": "Sun, 27 Dec 2026 19:00:49 +0000",
+      "snippet": "Don’t let a New Year’s celebration end in a DUI arrest. There is a better option!"
+    },
+    {
+      "title": "Golf cart safety classes ought to be mandatory",
+      "link": "https://www.villages-news.com/2026/12/27/golf-cart-safety-classes-ought-to-be-mandatory/",
+      "pubDate": "Sun, 27 Dec 2026 17:00:34 +0000",
+      "snippet": "A Village of McClure reader believes that golf cart safety classes ought to be mandatory in The Villages."
+    },
+    {
+      "title": "Readers have the right idea about widening golf cart lane on Morse bridge",
+      "link": "https://www.villages-news.com/2026/12/27/readers-have-the-right-idea-about-widening-golf-cart-lane-on-morse-bridge/",
+      "pubDate": "Sun, 27 Dec 2026 15:00:21 +0000",
+      "snippet": "A reader applauds the letter writers who have suggested widening the golf cart lane on the Morse Boulevard bridge."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "George Edward Williams",
+      "link": "https://www.villages-news.com/2026/12/27/george-edward-williams/",
+      "pubDate": "Sun, 27 Dec 2026 17:15:30 +0000",
+      "snippet": "George Williams will be remembered for his contagious sense of humor, kindness, generosity and loving personality. His legacy will live on through the lives he "
+    },
+    {
+      "title": "Michael James Easter",
+      "link": "https://www.villages-news.com/2026/12/27/michael-james-easter/",
+      "pubDate": "Sun, 27 Dec 2026 16:15:17 +0000",
+      "snippet": "Michael Easter was a world traveler, aviation enthusiast, and avid Disney fan. He enjoyed exploring the world with his wife, Sheila, as well as traveling to Dis"
+    },
+    {
+      "title": "Stephen S. Kelly",
+      "link": "https://www.villages-news.com/2026/12/27/stephen-s-kelly/",
+      "pubDate": "Sun, 27 Dec 2026 15:15:54 +0000",
+      "snippet": "Stephen Kelly loved golf, and had a love for genealogy which grew during their retirement years. They traveled within the U.S., Canada and Ireland in search of "
+    },
+    {
+      "title": "William John Gerke",
+      "link": "https://www.villages-news.com/2026/12/27/william-john-gerke/",
+      "pubDate": "Sun, 27 Dec 2026 14:15:53 +0000",
+      "snippet": "William Gerke acted as Board Member for many clubs, including the Brooklyn and Irish clubs, as well as the St. Patrick’s Day golf cart parade. But, most of all,"
+    },
+    {
+      "title": "David Alan Miller",
+      "link": "https://www.villages-news.com/2026/12/27/david-alan-miller/",
+      "pubDate": "Sun, 27 Dec 2026 13:15:36 +0000",
+      "snippet": "David Miller was a man of integrity who lived by a simple principle. His love for his family and friends ran deep, and he will be forever remembered for his ste"
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Check DistrictGov.org for daily golf course maintenance, tee times & pool schedules",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-28",
+      "snippet": "Official recreation center closures, pool maintenance, and District updates."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "No major road or gate closures reported — check DistrictGov.org for active projects",
+      "link": "https://districtgov.org",
+      "pubDate": "2026-12-28",
+      "snippet": "View official District capital improvement projects, gate maintenance, and roadway notices."
+    }
+  ]
+}
