@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:30:11.524Z",
+  "weather": {
+    "high": 55,
+    "low": 35,
+    "rainChance": 0,
+    "windMph": 11,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Slickwood",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Greg Warren Band",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "The Edge Of Rock",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "MPIRE",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "Blue Stone Circle",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
+    }
+  ],
+  "news": [
+    {
+      "title": "Villager ends up in hospital and facing DUI after drinking at restaurant",
+      "link": "https://www.villages-news.com/2026/12/29/villager-ends-up-in-hospital-and-facing-dui-after-drinking-at-restaurant/",
+      "pubDate": "Tue, 29 Dec 2026 23:59:44 +0000",
+      "snippet": "A Villager ended up in the hospital — and then in jail — after a crash following a night of drinking at Tequila Cantina at Southern Trace Plaza."
+    },
+    {
+      "title": "Man calls 911 from bedroom after Villager allegedly threatens him with knife",
+      "link": "https://www.villages-news.com/2026/12/29/man-calls-911-from-bedroom-after-villager-allegedly-threatens-him-with-knife/",
+      "pubDate": "Tue, 29 Dec 2026 23:30:45 +0000",
+      "snippet": "A man hid in a bedroom and called 911 after a Villager allegedly threatened to cut his throat and slashed his arm with a knife at a home in the Village of Santiago."
+    },
+    {
+      "title": "Young eastern bluebird opts for room service in Middleton",
+      "link": "https://www.villages-news.com/2026/12/29/young-eastern-bluebird-opts-for-room-service-in-middleton/",
+      "pubDate": "Tue, 29 Dec 2026 23:06:39 +0000",
+      "snippet": "In the community of Middleton, this adorable young eastern bluebird decided he wasn't going to chase breakfast today. Instead, he opened wide, sat back, and waited for something ta"
+    },
+    {
+      "title": "Villager claims fraudulent return was aimed at true Christmas spirit",
+      "link": "https://www.villages-news.com/2026/12/29/villager-claims-fraudulent-return-was-aimed-at-true-christmas-spirit/",
+      "pubDate": "Tue, 29 Dec 2026 23:00:20 +0000",
+      "snippet": "A Villager arrested for stealing sports cards from Target claimed he was only planning a fraudulent return so he could buy his fiancée a Christmas gift."
+    },
+    {
+      "title": "New Year’s holiday will impact trash collection in The Villages",
+      "link": "https://www.villages-news.com/2026/12/29/new-years-holiday-will-impact-trash-collection-in-the-villages-3/",
+      "pubDate": "Tue, 29 Dec 2026 22:30:02 +0000",
+      "snippet": "The New Year’s holiday will impact trash collection in The Villages."
+    },
+    {
+      "title": "Motorized bicyclist busted with drugs after running stop sign",
+      "link": "https://www.villages-news.com/2026/12/29/motorized-bicyclist-busted-with-drugs-after-running-stop-sign/",
+      "pubDate": "Tue, 29 Dec 2026 22:00:05 +0000",
+      "snippet": "A Wildwood man riding a motorized bicycle was arrested on drug charges after running a stop sign late Monday night."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Residents deserve a clear plan as county offices close",
+      "link": "https://www.villages-news.com/2026/12/29/residents-deserve-a-clear-plan-as-county-offices-close/",
+      "pubDate": "Tue, 29 Dec 2026 20:00:31 +0000",
+      "snippet": "Jeremy Scott argues that Sumter County owes residents a clear, regularly updated guide as county offices close and transition."
+    },
+    {
+      "title": "The north part of The Villages needs to secede from the rest of Florida’s Friendliest Hometown",
+      "link": "https://www.villages-news.com/2026/12/29/the-north-part-of-the-villages-needs-to-secede-from-the-rest-of-floridas-friendliest-hometown/",
+      "pubDate": "Tue, 29 Dec 2026 18:00:00 +0000",
+      "snippet": "A longtime resident believes the north part of The Villages needs to secede from the rest of Florida’s Friendliest Hometown."
+    },
+    {
+      "title": "Jacobs trash collection practice is not acceptable to retirees",
+      "link": "https://www.villages-news.com/2026/12/29/jacobs-trash-collection-practice-is-not-acceptable-to-retirees/",
+      "pubDate": "Tue, 29 Dec 2026 16:00:01 +0000",
+      "snippet": "A Villager objects to the early hour of arrival of trash trucks in The Villages."
+    },
+    {
+      "title": "Excited about Sur La Table coming to Eastport",
+      "link": "https://www.villages-news.com/2026/12/29/excited-about-sur-la-table-coming-to-eastport/",
+      "pubDate": "Tue, 29 Dec 2026 14:00:28 +0000",
+      "snippet": "A Villager is excited about Sur La Table coming to Eastport."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Vicki Ellen Smiley",
+      "link": "https://www.villages-news.com/2026/12/29/vicki-ellen-smiley/",
+      "pubDate": "Tue, 29 Dec 2026 17:15:21 +0000",
+      "snippet": "Vicki Smiley will be remembered for her laughter, her frankness, and her enduring love for her family and friends. She loved the trips, trying new food and cheering Ken on, and usi"
+    },
+    {
+      "title": "Barbara Bieze",
+      "link": "https://www.villages-news.com/2026/12/29/barbara-bieze/",
+      "pubDate": "Tue, 29 Dec 2026 16:15:32 +0000",
+      "snippet": "Barbara Bieze enjoyed baking, attending church, playing Bunco & Mahjong and catching up with her children & grandchildren. She was also involved in the Chicagoland Club, the Darlin"
+    },
+    {
+      "title": "John Francis Becker",
+      "link": "https://www.villages-news.com/2026/12/29/john-francis-becker/",
+      "pubDate": "Tue, 29 Dec 2026 15:15:13 +0000",
+      "snippet": "John Becker loved sharing his military service in the US Army, his Catholic faith, and the time he shared with his family & friends formed the lasting memory of a life well lived."
+    },
+    {
+      "title": "Stanley Michael Ross",
+      "link": "https://www.villages-news.com/2026/12/29/stanley-michael-ross/",
+      "pubDate": "Tue, 29 Dec 2026 14:15:12 +0000",
+      "snippet": "Stanley Ross especially treasured the closeness he developed with his brothers after moving to Florida. Some of his happiest memories were made alongside them, whether on the golf "
+    },
+    {
+      "title": "Roselia Santiamo",
+      "link": "https://www.villages-news.com/2026/12/29/roselia-santiamo/",
+      "pubDate": "Tue, 29 Dec 2026 13:15:51 +0000",
+      "snippet": "Roselia Santiamo found her greatest joy in life’s simple pleasures, cherishing moments spent surrounded by her family, traveling to new places, sharing lively conversations with de"
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "La Hacienda Recreation Sports Pool",
+      "link": "https://www.districtgov.org/whats-happening/la-hacienda-recreation-sports-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Hemingway Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/hemingway-neighborhood-recreation-area-outdoor-facilities-and-adult-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Weather Advisory: Golf Closures",
+      "link": "https://www.districtgov.org/whats-happening/news/weather-advisory-golf-closures/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "New Year Office Closures &#038; Sanitation",
+      "link": "https://www.districtgov.org/whats-happening/new-year-office-closures-038-sanitation/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Pennecamp Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/pennecamp-neighborhood-recreation-area-outdoor-facilities-and-adult-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "First Responders Recreation Indoor Facilities, Outdoor Facilities and Family Pool",
+      "link": "https://www.districtgov.org/whats-happening/first-responders-recreation-indoor-facilities-outdoor-facilities-and-family-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "Unlicensed driver from Mexico jailed after traffic stop near Wawa",
+      "link": "https://www.villages-news.com/2026/12/29/unlicensed-driver-from-mexico-jailed-after-traffic-stop-near-wawa/",
+      "pubDate": "Tue, 29 Dec 2026 15:00:16 +0000",
+      "snippet": "An unlicensed driver from Mexico was jailed after a traffic stop near Wawa in Oxford."
+    }
+  ]
+}
