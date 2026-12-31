@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:44:40.779Z",
+  "weather": {
+    "high": 59,
+    "low": 37,
+    "rainChance": 0,
+    "windMph": 11,
+    "condition": "Overcast"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "Rocky and The Rollers",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "The 789s",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "CLUB CTRL Feat. DJ Lu-S",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "Alan Ross Karaoke",
+      "notes": "12:00 PM - 2:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "The Brothers Jukebox",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "No Scheduled Daytime Square Markets Today",
+      "location": "Town Squares",
+      "time": "All Day",
+      "details": "Check TheVillagesEntertainment.com for upcoming special events."
+    }
+  ],
+  "news": [
+    {
+      "title": "Big alligator soaks up the sun after a chilly night in The Villages",
+      "link": "https://www.villages-news.com/2026/12/30/big-alligator-soaks-up-the-sun-after-a-chilly-night-in-the-villages/",
+      "pubDate": "Thu, 31 Dec 2026 00:19:36 +0000",
+      "snippet": "After a very cold night in Florida, nobody is in a rush to get moving. Stretched out in the grass beside a retention pond, this big alligator took full advantage of the daytime sun"
+    },
+    {
+      "title": "President Trump’s visit to The Villages was top story of 2026",
+      "link": "https://www.villages-news.com/2026/12/30/no-1-president-trumps-visit-to-the-villages-was-top-story-of-2026/",
+      "pubDate": "Wed, 30 Dec 2026 23:59:51 +0000",
+      "snippet": "The arrival in The Villages of the world’s No. 1 newsmaker had to be our No. 1 story of 2026."
+    },
+    {
+      "title": "No. 2: Financial adviser disappears along with elderly retirees’ nest eggs",
+      "link": "https://www.villages-news.com/2026/12/30/no-2-financial-adviser-disappears-along-with-elderly-retirees-nest-eggs/",
+      "pubDate": "Wed, 30 Dec 2026 23:45:20 +0000",
+      "snippet": "This year a financial advisor mysteriously disappeared from The Villages, along with the nest eggs of many elderly retirees. It was our No. 2 story of 2026."
+    },
+    {
+      "title": "No. 3: ‘Grandchildren from hell’ torment retirees in Florida’s Friendliest Hometown",
+      "link": "https://www.villages-news.com/2026/12/30/no-3-grandchildren-from-hell-torment-retirees-in-floridas-friendliest-hometown/",
+      "pubDate": "Wed, 30 Dec 2026 23:30:11 +0000",
+      "snippet": "A terrible twosome dominated headlines in 2026 by terrorizing Villagers in a villa community."
+    },
+    {
+      "title": "No. 4: Villager who served as 9/11 first responder dies in gruesome golf cart crash",
+      "link": "https://www.villages-news.com/2026/12/30/no-4-villager-who-served-as-9-11-first-responder-dies-in-gruesome-golf-cart-crash/",
+      "pubDate": "Wed, 30 Dec 2026 23:00:40 +0000",
+      "snippet": "At No. 4 on our countdown of the Top 10 stories of 2026 is a heartbreaking June tragedy that shook residents across The Villages."
+    },
+    {
+      "title": "No. 5: Snowbird golf cart fatality pushes AAC into action on Morse Boulevard",
+      "link": "https://www.villages-news.com/2026/12/30/no-5-snowbird-golf-cart-fatality-pushes-aac-into-action-on-morse-boulevard/",
+      "pubDate": "Wed, 30 Dec 2026 22:30:22 +0000",
+      "snippet": "A spring tragedy reignited one of The Villages’ most contentious safety battles. It was our No. 5 story in 2026."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Thank you to our loyal readers who have made Villages-News.com the No. 1 news site in The Villages",
+      "link": "https://www.villages-news.com/2026/12/30/thank-you-to-our-loyal-readers-who-have-made-villages-news-com-the-no-1-news-site-in-the-villages/",
+      "pubDate": "Wed, 30 Dec 2026 17:00:57 +0000",
+      "snippet": "As we close the book on 2026 and get ready to welcome 2027, we want to pause and say a heartfelt thank you to the people who make everything we do possible: our loyal readers."
+    },
+    {
+      "title": "Widow honored with Golden Pen award for taking on taboo topic in The Villages",
+      "link": "https://www.villages-news.com/2026/12/30/widow-honored-with-golden-pen-award-for-taking-on-taboo-topic-in-the-villages/",
+      "pubDate": "Wed, 30 Dec 2026 16:00:27 +0000",
+      "snippet": "A widow has been honored with Villages-News.com’s Golden Pen award for taking on a taboo topic in The Villages."
+    },
+    {
+      "title": "Most debated topic in Letters to the Editor in 2026",
+      "link": "https://www.villages-news.com/2026/12/30/most-debated-topic-in-letters-to-the-editor-in-2026/",
+      "pubDate": "Wed, 30 Dec 2026 15:00:42 +0000",
+      "snippet": "We’ve got opposing views on the hottest topic debated in 2026 in Letters to the Editor in Villages-News.com."
+    },
+    {
+      "title": "Power of the Pen Award goes to Grandma with message about golf carts",
+      "link": "https://www.villages-news.com/2026/12/30/power-of-the-pen-award-goes-to-grandma-with-message-about-golf-carts/",
+      "pubDate": "Wed, 30 Dec 2026 14:00:06 +0000",
+      "snippet": "A grandmother's heartfelt plea won the 2026 \"Power of the Pen\" Award from the editorial board at Villages-News.com."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Nancy Marie Bashore",
+      "link": "https://www.villages-news.com/2026/12/30/nancy-marie-bashore/",
+      "pubDate": "Wed, 30 Dec 2026 17:15:56 +0000",
+      "snippet": "Nancy Bashore had a fondness for horseback riding and swimming. She especially loved the sunshine and palm trees, finding joy in the warmth and beauty of the outdoors."
+    },
+    {
+      "title": "Judith Ann Brzezinski",
+      "link": "https://www.villages-news.com/2026/12/30/judith-ann-brzezinski/",
+      "pubDate": "Wed, 30 Dec 2026 16:15:03 +0000",
+      "snippet": "Judith Brzezinski loved to gather people together for food and fun, making everyone feel welcome. She loved to travel and enjoyed learning new crafts and skills from Chinese cookin"
+    },
+    {
+      "title": "Russell Miller Broderick Jr.",
+      "link": "https://www.villages-news.com/2026/12/30/russell-miller-broderick-jr/",
+      "pubDate": "Wed, 30 Dec 2026 15:15:34 +0000",
+      "snippet": "Russell Broderick Jr. enjoyed golfing throughout his retirement and was an enthusiastic Michigan State Spartans and Detroit Lions fan. In his later years, he especially enjoyed wat"
+    },
+    {
+      "title": "Judith Diane Marchionne",
+      "link": "https://www.villages-news.com/2026/12/30/judith-diane-marchionne/",
+      "pubDate": "Wed, 30 Dec 2026 14:15:25 +0000",
+      "snippet": "Judith Marchionne's smile had a way of lighting up a room, and her laughter could always be heard above the crowd. Her warmth, spirit, and presence made her unforgettable to those "
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "Weather Advisory: Golf Closures",
+      "link": "https://www.districtgov.org/whats-happening/news/weather-advisory-golf-closures/",
+      "pubDate": "12/30/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Eisenhower Recreation Sports Pool",
+      "link": "https://www.districtgov.org/whats-happening/eisenhower-recreation-sports-pool/",
+      "pubDate": "12/30/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Osceola Hills Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/osceola-hills-neighborhood-recreation-area-outdoor-facilities-and-adult-pool/",
+      "pubDate": "12/30/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "La Hacienda Recreation Sports Pool",
+      "link": "https://www.districtgov.org/whats-happening/la-hacienda-recreation-sports-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Hemingway Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/hemingway-neighborhood-recreation-area-outdoor-facilities-and-adult-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "New Year Office Closures &#038; Sanitation",
+      "link": "https://www.districtgov.org/whats-happening/new-year-office-closures-038-sanitation/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "No major road or gate closures reported today",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2026-12-31",
+      "snippet": ""
+    }
+  ]
+}
