@@ -1,142 +1,136 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:30:12.689Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:30:25.805Z",
   "weather": {
     "high": 64,
-    "low": 39,
+    "low": 37,
     "rainChance": 0,
-    "windMph": 10,
-    "condition": "Mainly clear"
+    "windMph": 6,
+    "condition": "Foggy"
   },
   "nightlyEntertainment": [
     {
       "square": "Spanish Springs Town Square",
-      "act": "Eighteen87",
+      "act": "NextGen",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Lake Sumter Landing",
-      "act": "The Edge Of Rock",
+      "act": "Midnight Mayhem",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Brownwood Paddock Square",
-      "act": "40 Years 2 Late",
+      "act": "Beauty &#038; The Beats",
       "notes": "5:00 PM - 9:00 PM"
     },
     {
       "square": "Sawgrass Grove",
-      "act": "Billy Buchanan &#038; His Rock N&#8217; Soul Revue",
-      "notes": "5:00 PM - 9:00 PM"
+      "act": "The Jammy Dodgers 12pm-3pm | Think Big Band 5pm-9pm",
+      "notes": "8:00 AM - 6:00 PM"
     },
     {
       "square": "Eastport",
-      "act": "Greg Warren Band",
+      "act": "The Mordigans",
       "notes": "5:00 PM - 9:00 PM"
     }
   ],
   "squareEvents": [
     {
-      "title": "Club Car Show",
-      "location": "Lake Sumter Landing / Brownwood Paddock Square",
-      "time": "5:00 PM - 8:00 PM",
-      "details": "Local car club showcase alongside nightly square entertainment (check TheVillagesEntertainment.com for active clubs)."
+      "title": "Hometown Market",
+      "location": "Brownwood Paddock Square",
+      "time": "9:00 AM - 1:00 PM",
+      "details": "Weekly outdoor market with local produce, baked goods, wellness items, and artisan vendors."
     }
   ],
   "news": [
     {
-      "title": "Villager takes fall during field sobriety exercises after seasonal celebration",
-      "link": "https://www.villages-news.com/2026/12/31/villager-takes-fall-during-field-sobriety-exercises-after-seasonal-celebration/",
-      "pubDate": "Thu, 31 Dec 2026 23:59:54 +0000",
-      "snippet": "A Village of St. Charles woman’s holiday cheer apparently spilled over a bit too early this week when she got her vehicle stuck in Leesburg and took a tumble during field sobriety "
+      "title": "Demonstrators in The Villages to call on new Congress to deliver on promises",
+      "link": "https://www.villages-news.com/2027/01/01/demonstrators-in-the-villages-to-call-on-new-congress-to-deliver-on-promises/",
+      "pubDate": "Fri, 01 Jan 2027 23:59:18 +0000",
+      "snippet": "Demonstrators in The Villages are planning to gather Sunday afternoon to send a message to the new Congress right as lawmakers are sworn in."
     },
     {
-      "title": "Villager arrested at his home after confronted with shoplifting surveillance photos",
-      "link": "https://www.villages-news.com/2026/12/31/villager-arrested-at-his-home-after-confronted-with-shoplifting-surveillance-photos/",
-      "pubDate": "Thu, 31 Dec 2026 23:00:26 +0000",
-      "snippet": "A 77-year-old Villager was arrested after a deputy showed up at his door with surveillance photos linking him to a string of self-checkout thefts at Walmart."
+      "title": "Medical employee suspected of ripping off patients at local clinic",
+      "link": "https://www.villages-news.com/2027/01/01/medical-employee-suspected-of-ripping-off-patients-at-local-clinic/",
+      "pubDate": "Fri, 01 Jan 2027 23:45:05 +0000",
+      "snippet": "A former employee of a medical clinic was arrested this week on accusations she stole patients’ bank card information and funneled hundreds of dollars into her own accounts."
     },
     {
-      "title": "Inspector orders ‘Stop Sale’ on Alfredo sauce at restaurant in The Villages",
-      "link": "https://www.villages-news.com/2026/12/31/inspector-orders-stop-sale-on-alfredo-sauce-at-restaurant-in-the-villages/",
-      "pubDate": "Thu, 31 Dec 2026 22:30:22 +0000",
-      "snippet": "A state inspector ordered a “Stop Sale” on Alfredo sauce and cited 16 violations during a routine inspection at a restaurant in The Villages."
+      "title": "First Peach Valley Café in The Villages opening after the holidays",
+      "link": "https://www.villages-news.com/2027/01/01/first-peach-valley-cafe-in-the-villages-opening-after-the-holidays/",
+      "pubDate": "Fri, 01 Jan 2027 23:30:48 +0000",
+      "snippet": "The first Peach Valley Café in The Villages is nearly ready to welcome diners, with plans to open after the holidays."
     },
     {
-      "title": "Thirsty suspect allegedly steals bottle of bourbon from Total Wine",
-      "link": "https://www.villages-news.com/2026/12/31/thirsty-suspect-allegedly-steals-bottle-of-bourbon-from-total-wine/",
-      "pubDate": "Thu, 31 Dec 2026 22:00:23 +0000",
-      "snippet": "A woman with top-shelf taste was arrested Saturday after allegedly trying to get a head start on New Year’s Eve with a stolen bottle of bourbon from Total Wine at Lady Lake Commons"
+      "title": "Golden sky welcomes 2027 in The Villages",
+      "link": "https://www.villages-news.com/2027/01/01/golden-sky-welcomes-2027-in-the-villages/",
+      "pubDate": "Fri, 01 Jan 2027 23:00:41 +0000",
+      "snippet": "Here's to new beginnings. A lone figure pauses at the edge of the wetlands as the sun lights the sky in orange and gold, a fitting way to welcome 2027 in The Villages. Thanks to Ro"
     },
     {
-      "title": "Belligerent woman arrested near Green Key after allegedly hitting boyfriend",
-      "link": "https://www.villages-news.com/2026/12/31/belligerent-woman-arrested-near-green-key-after-allegedly-hitting-boyfriend/",
-      "pubDate": "Thu, 31 Dec 2026 21:00:09 +0000",
-      "snippet": "A 21-year-old Lady Lake woman described by police as “extremely belligerent” was arrested Sunday night near the Green Key development after allegedly hitting her boyfriend in the f"
+      "title": "Ready to take down the Christmas tree? Here’s how to dispose of it",
+      "link": "https://www.villages-news.com/2027/01/01/ready-to-take-down-the-christmas-tree-heres-how-to-dispose-of-it/",
+      "pubDate": "Fri, 01 Jan 2027 23:00:31 +0000",
+      "snippet": "As the holidays wrap up, residents in The Villages and Middleton have specific guidelines for disposing of live and artificial Christmas trees depending on where they live."
+    },
+    {
+      "title": "Don Deakin will host the next Q&A meeting at Mulberry Grove",
+      "link": "https://www.villages-news.com/2027/01/01/don-deakin-will-host-the-next-qa-meeting-at-mulberry-grove/",
+      "pubDate": "Fri, 01 Jan 2027 22:30:10 +0000",
+      "snippet": "Don Deakin will host the next Q&A meeting at Mulberry Grove Recreation Center."
     }
   ],
   "lettersAndOpinions": [
     {
-      "title": "Property tax relief for seniors should not mean losing our community services",
-      "link": "https://www.villages-news.com/2026/12/31/property-tax-relief-for-seniors-should-not-mean-losing-our-community-services/",
-      "pubDate": "Thu, 31 Dec 2026 20:00:46 +0000",
-      "snippet": "A Villager contends that property tax relief for seniors should not mean the loss of community services."
+      "title": "Trump is using Cuban Americans for his own purpose",
+      "link": "https://www.villages-news.com/2027/01/01/trump-is-using-cuban-americans-for-his-own-purpose/",
+      "pubDate": "Fri, 01 Jan 2027 20:00:34 +0000",
+      "snippet": "A Villager believes President Trump is using Cuban Americans for his own purpose."
     },
     {
-      "title": "New Year’s holiday will impact trash collection in The Villages",
-      "link": "https://www.villages-news.com/2026/12/31/new-years-holiday-will-impact-trash-collection-in-the-villages-4/",
-      "pubDate": "Thu, 31 Dec 2026 19:00:29 +0000",
-      "snippet": "The New Year’s holiday will impact trash collection in The Villages."
+      "title": "Sherry of Wildwood has a selfish view on annex that’s about to close",
+      "link": "https://www.villages-news.com/2027/01/01/sherry-of-wildwood-has-a-selfish-view-on-annex-thats-about-to-close/",
+      "pubDate": "Fri, 01 Jan 2027 18:00:32 +0000",
+      "snippet": "A Villager responds to a letter writer from Wildwood who bashed the Sumter County Annex on County Road 466."
     },
     {
-      "title": "What would Trump-hating lady know about the threat posed by Cuba?",
-      "link": "https://www.villages-news.com/2026/12/31/what-would-trump-hating-lady-know-about-the-threat-posed-by-cuba/",
-      "pubDate": "Thu, 31 Dec 2026 18:00:05 +0000",
-      "snippet": "A Villager wonders what a “Trump-hating lady” would know about the threat posed by Cuba."
+      "title": "Get your facts straight on Cuba",
+      "link": "https://www.villages-news.com/2027/01/01/get-your-facts-straight-on-cuba/",
+      "pubDate": "Fri, 01 Jan 2027 16:00:15 +0000",
+      "snippet": "A Summerfield reader challenges a letter writer’s assessment of the United States’ long, contentious history with Cuba."
     },
     {
-      "title": "Sumter County Annex is just a financial waste of taxpayer money",
-      "link": "https://www.villages-news.com/2026/12/31/sumter-county-annex-is-just-a-financial-waste-of-taxpayer-money/",
-      "pubDate": "Thu, 31 Dec 2026 16:00:55 +0000",
-      "snippet": "A reader believes the Sumter County Annex is a financial waste of taxpayer money."
-    },
-    {
-      "title": "A dictator’s playbook",
-      "link": "https://www.villages-news.com/2026/12/31/a-dictators-playbook/",
-      "pubDate": "Thu, 31 Dec 2026 14:00:48 +0000",
-      "snippet": "A Villager warns that authoritarianism comes wrapped in flags, grievance and promises of greatness."
+      "title": "Sick and tired of self-entitled politicians",
+      "link": "https://www.villages-news.com/2027/01/01/sick-and-tired-of-self-entitled-politicians/",
+      "pubDate": "Fri, 01 Jan 2027 14:00:30 +0000",
+      "snippet": "A Villager is sick and tired of self-entitled politicians."
     }
   ],
   "obituaries": [
     {
-      "title": "William Gerald Hersh",
-      "link": "https://www.villages-news.com/2026/12/31/william-gerald-hersh/",
-      "pubDate": "Thu, 31 Dec 2026 17:15:18 +0000",
-      "snippet": "William Hersh had a passion for fishing and golfing, finding enjoyment in the outdoors and life’s simple pleasures."
+      "title": "Thomas E. Moses",
+      "link": "https://www.villages-news.com/2027/01/01/thomas-e-moses/",
+      "pubDate": "Fri, 01 Jan 2027 17:15:12 +0000",
+      "snippet": "Thomas Moses enjoyed coaching his son's baseball and supporting his daughter's goals and ambitions. Tom loved traveling on multiple trips to Jamaica and cruises with his wife Dotty"
     },
     {
-      "title": "James Robert Talty",
-      "link": "https://www.villages-news.com/2026/12/31/james-robert-talty/",
-      "pubDate": "Thu, 31 Dec 2026 16:15:46 +0000",
-      "snippet": "James Talty will be remembered as a man who loved his family, took pride in his work, valued his friendships, and truly enjoyed the life he built. Whether spending time outdoors, e"
+      "title": "Kathleen M. Derbin",
+      "link": "https://www.villages-news.com/2027/01/01/kathleen-m-derbin/",
+      "pubDate": "Fri, 01 Jan 2027 16:15:36 +0000",
+      "snippet": "Kathleen Derbin was the one who remembered to keep in touch, send a card, check in, and answer every phone call. She made an effort to stay connected, and those little gestures mea"
     },
     {
-      "title": "Wanda Pace",
-      "link": "https://www.villages-news.com/2026/12/31/wanda-pace/",
-      "pubDate": "Thu, 31 Dec 2026 15:15:43 +0000",
-      "snippet": "Wanda Pace was a woman of Christian faith with a loving and selfless heart. She was always putting the needs of others before her own, showing her love through kindness, generosity"
+      "title": "Steven Robert Shewalter Sr.",
+      "link": "https://www.villages-news.com/2027/01/01/steven-robert-shewalter-sr/",
+      "pubDate": "Fri, 01 Jan 2027 15:15:17 +0000",
+      "snippet": "Steven Shewalter Sr. will be fondly remembered for his quick wit, playful spirit, corny jokes, and the silly nicknames he affectionately gave his children. His quirky sense of humo"
     },
     {
-      "title": "Charles W. Ponko",
-      "link": "https://www.villages-news.com/2026/12/31/charles-w-ponko/",
-      "pubDate": "Thu, 31 Dec 2026 14:15:35 +0000",
-      "snippet": "Charles Ponko was a proud veteran of the United States Army who served in the Korean War. He was by faith a member of Jehovah Witnesses, and loved his family deeply."
-    },
-    {
-      "title": "Madonna L. Mulmat",
-      "link": "https://www.villages-news.com/2026/12/31/madonna-l-mulmat/",
-      "pubDate": "Thu, 31 Dec 2026 13:15:57 +0000",
-      "snippet": "Madonna Mulmat was affiliated with the Abundance of Love organization in The Villages to which she donated all her looming projects."
+      "title": "Cherie-Ann McLellan",
+      "link": "https://www.villages-news.com/2027/01/01/cherie-ann-mclellan/",
+      "pubDate": "Fri, 01 Jan 2027 14:15:19 +0000",
+      "snippet": "Cherie-Ann McLellan enjoyed going to the beach, listening to live music, spending time in nature, horses, caring for her baby cows and loved spending time on her farm. She loved ho"
     }
   ],
   "golfAndRec": [
@@ -179,16 +173,10 @@
   ],
   "trafficAndGates": [
     {
-      "title": "Oxford man arrested with drugs during traffic stop",
-      "link": "https://www.villages-news.com/2026/12/31/oxford-man-arrested-with-drugs-during-traffic-stop/",
-      "pubDate": "Thu, 31 Dec 2026 17:00:32 +0000",
-      "snippet": "An Oxford man was arrested on drug charges Tuesday afternoon following a traffic stop in Webster."
-    },
-    {
-      "title": "Suspect with drugs arrested near trucking center on State Road 44",
-      "link": "https://www.villages-news.com/2026/12/31/suspect-with-drugs-arrested-near-trucking-center-on-state-road-44/",
-      "pubDate": "Thu, 31 Dec 2026 15:00:25 +0000",
-      "snippet": "An Ocoee man was arrested on drug charges Tuesday night following a traffic stop near a State Road 44 trucking center."
+      "title": "No major road or gate closures reported today",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2027-01-02",
+      "snippet": ""
     }
   ]
 }
