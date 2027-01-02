@@ -1,0 +1,182 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:30:25.805Z",
+  "weather": {
+    "high": 64,
+    "low": 37,
+    "rainChance": 0,
+    "windMph": 6,
+    "condition": "Foggy"
+  },
+  "nightlyEntertainment": [
+    {
+      "square": "Spanish Springs Town Square",
+      "act": "NextGen",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Lake Sumter Landing",
+      "act": "Midnight Mayhem",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Brownwood Paddock Square",
+      "act": "Beauty &#038; The Beats",
+      "notes": "5:00 PM - 9:00 PM"
+    },
+    {
+      "square": "Sawgrass Grove",
+      "act": "The Jammy Dodgers 12pm-3pm | Think Big Band 5pm-9pm",
+      "notes": "8:00 AM - 6:00 PM"
+    },
+    {
+      "square": "Eastport",
+      "act": "The Mordigans",
+      "notes": "5:00 PM - 9:00 PM"
+    }
+  ],
+  "squareEvents": [
+    {
+      "title": "Hometown Market",
+      "location": "Brownwood Paddock Square",
+      "time": "9:00 AM - 1:00 PM",
+      "details": "Weekly outdoor market with local produce, baked goods, wellness items, and artisan vendors."
+    }
+  ],
+  "news": [
+    {
+      "title": "Demonstrators in The Villages to call on new Congress to deliver on promises",
+      "link": "https://www.villages-news.com/2027/01/01/demonstrators-in-the-villages-to-call-on-new-congress-to-deliver-on-promises/",
+      "pubDate": "Fri, 01 Jan 2027 23:59:18 +0000",
+      "snippet": "Demonstrators in The Villages are planning to gather Sunday afternoon to send a message to the new Congress right as lawmakers are sworn in."
+    },
+    {
+      "title": "Medical employee suspected of ripping off patients at local clinic",
+      "link": "https://www.villages-news.com/2027/01/01/medical-employee-suspected-of-ripping-off-patients-at-local-clinic/",
+      "pubDate": "Fri, 01 Jan 2027 23:45:05 +0000",
+      "snippet": "A former employee of a medical clinic was arrested this week on accusations she stole patients’ bank card information and funneled hundreds of dollars into her own accounts."
+    },
+    {
+      "title": "First Peach Valley Café in The Villages opening after the holidays",
+      "link": "https://www.villages-news.com/2027/01/01/first-peach-valley-cafe-in-the-villages-opening-after-the-holidays/",
+      "pubDate": "Fri, 01 Jan 2027 23:30:48 +0000",
+      "snippet": "The first Peach Valley Café in The Villages is nearly ready to welcome diners, with plans to open after the holidays."
+    },
+    {
+      "title": "Golden sky welcomes 2027 in The Villages",
+      "link": "https://www.villages-news.com/2027/01/01/golden-sky-welcomes-2027-in-the-villages/",
+      "pubDate": "Fri, 01 Jan 2027 23:00:41 +0000",
+      "snippet": "Here's to new beginnings. A lone figure pauses at the edge of the wetlands as the sun lights the sky in orange and gold, a fitting way to welcome 2027 in The Villages. Thanks to Ro"
+    },
+    {
+      "title": "Ready to take down the Christmas tree? Here’s how to dispose of it",
+      "link": "https://www.villages-news.com/2027/01/01/ready-to-take-down-the-christmas-tree-heres-how-to-dispose-of-it/",
+      "pubDate": "Fri, 01 Jan 2027 23:00:31 +0000",
+      "snippet": "As the holidays wrap up, residents in The Villages and Middleton have specific guidelines for disposing of live and artificial Christmas trees depending on where they live."
+    },
+    {
+      "title": "Don Deakin will host the next Q&A meeting at Mulberry Grove",
+      "link": "https://www.villages-news.com/2027/01/01/don-deakin-will-host-the-next-qa-meeting-at-mulberry-grove/",
+      "pubDate": "Fri, 01 Jan 2027 22:30:10 +0000",
+      "snippet": "Don Deakin will host the next Q&A meeting at Mulberry Grove Recreation Center."
+    }
+  ],
+  "lettersAndOpinions": [
+    {
+      "title": "Trump is using Cuban Americans for his own purpose",
+      "link": "https://www.villages-news.com/2027/01/01/trump-is-using-cuban-americans-for-his-own-purpose/",
+      "pubDate": "Fri, 01 Jan 2027 20:00:34 +0000",
+      "snippet": "A Villager believes President Trump is using Cuban Americans for his own purpose."
+    },
+    {
+      "title": "Sherry of Wildwood has a selfish view on annex that’s about to close",
+      "link": "https://www.villages-news.com/2027/01/01/sherry-of-wildwood-has-a-selfish-view-on-annex-thats-about-to-close/",
+      "pubDate": "Fri, 01 Jan 2027 18:00:32 +0000",
+      "snippet": "A Villager responds to a letter writer from Wildwood who bashed the Sumter County Annex on County Road 466."
+    },
+    {
+      "title": "Get your facts straight on Cuba",
+      "link": "https://www.villages-news.com/2027/01/01/get-your-facts-straight-on-cuba/",
+      "pubDate": "Fri, 01 Jan 2027 16:00:15 +0000",
+      "snippet": "A Summerfield reader challenges a letter writer’s assessment of the United States’ long, contentious history with Cuba."
+    },
+    {
+      "title": "Sick and tired of self-entitled politicians",
+      "link": "https://www.villages-news.com/2027/01/01/sick-and-tired-of-self-entitled-politicians/",
+      "pubDate": "Fri, 01 Jan 2027 14:00:30 +0000",
+      "snippet": "A Villager is sick and tired of self-entitled politicians."
+    }
+  ],
+  "obituaries": [
+    {
+      "title": "Thomas E. Moses",
+      "link": "https://www.villages-news.com/2027/01/01/thomas-e-moses/",
+      "pubDate": "Fri, 01 Jan 2027 17:15:12 +0000",
+      "snippet": "Thomas Moses enjoyed coaching his son's baseball and supporting his daughter's goals and ambitions. Tom loved traveling on multiple trips to Jamaica and cruises with his wife Dotty"
+    },
+    {
+      "title": "Kathleen M. Derbin",
+      "link": "https://www.villages-news.com/2027/01/01/kathleen-m-derbin/",
+      "pubDate": "Fri, 01 Jan 2027 16:15:36 +0000",
+      "snippet": "Kathleen Derbin was the one who remembered to keep in touch, send a card, check in, and answer every phone call. She made an effort to stay connected, and those little gestures mea"
+    },
+    {
+      "title": "Steven Robert Shewalter Sr.",
+      "link": "https://www.villages-news.com/2027/01/01/steven-robert-shewalter-sr/",
+      "pubDate": "Fri, 01 Jan 2027 15:15:17 +0000",
+      "snippet": "Steven Shewalter Sr. will be fondly remembered for his quick wit, playful spirit, corny jokes, and the silly nicknames he affectionately gave his children. His quirky sense of humo"
+    },
+    {
+      "title": "Cherie-Ann McLellan",
+      "link": "https://www.villages-news.com/2027/01/01/cherie-ann-mclellan/",
+      "pubDate": "Fri, 01 Jan 2027 14:15:19 +0000",
+      "snippet": "Cherie-Ann McLellan enjoyed going to the beach, listening to live music, spending time in nature, horses, caring for her baby cows and loved spending time on her farm. She loved ho"
+    }
+  ],
+  "golfAndRec": [
+    {
+      "title": "District Weekly Bulletin '26 Vol. 52",
+      "link": "https://www.districtgov.org/whats-happening/district-weekly-bulletin-26-vol-52/",
+      "pubDate": "12/31/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Weather Advisory: Golf Closures",
+      "link": "https://www.districtgov.org/whats-happening/news/weather-advisory-golf-closures/",
+      "pubDate": "12/30/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Eisenhower Recreation Sports Pool",
+      "link": "https://www.districtgov.org/whats-happening/eisenhower-recreation-sports-pool/",
+      "pubDate": "12/30/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Osceola Hills Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/osceola-hills-neighborhood-recreation-area-outdoor-facilities-and-adult-pool/",
+      "pubDate": "12/30/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "La Hacienda Recreation Sports Pool",
+      "link": "https://www.districtgov.org/whats-happening/la-hacienda-recreation-sports-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    },
+    {
+      "title": "Hemingway Neighborhood Recreation Area Outdoor Facilities and Adult Pool",
+      "link": "https://www.districtgov.org/whats-happening/hemingway-neighborhood-recreation-area-outdoor-facilities-and-adult-pool/",
+      "pubDate": "12/29/26",
+      "snippet": "Official DistrictGov notice."
+    }
+  ],
+  "trafficAndGates": [
+    {
+      "title": "No major road or gate closures reported today",
+      "link": "https://www.districtgov.org/whats-happening/",
+      "pubDate": "2027-01-02",
+      "snippet": ""
+    }
+  ]
+}
